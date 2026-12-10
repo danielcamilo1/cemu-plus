@@ -2,3 +2,5 @@
 /src/main/assets/hash.txt
 *.po
 *.pot
+
+!src/main/assets/translations/zh_TW/cemu.po

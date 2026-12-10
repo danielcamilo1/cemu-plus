@@ -1,0 +1,4322 @@
+# Traditional Chinese (Taiwan) translation for Cemu Plus.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_TW\n"
+
+msgid "&0.125x speed"
+msgstr "&0.125倍 速度"
+
+msgid "&0.25x speed"
+msgstr "&0.25倍 速度"
+
+msgid "&0.5x speed"
+msgstr "&0.5倍 速度"
+
+msgid "&1x speed"
+msgstr "&1倍 速度"
+
+msgid "&2x speed"
+msgstr "&2倍 速度"
+
+msgid "&4x speed"
+msgstr "&4倍 速度"
+
+msgid "&8x speed"
+msgstr "&8倍 速度"
+
+msgid "&About Cemu"
+msgstr "關於 Cemu(&A)"
+
+msgid "&Accurate barriers (Vulkan)"
+msgstr "精確同步屏障 (Vulkan)(&A)"
+
+msgid "&Active account"
+msgstr "當前帳號(&A)"
+
+msgid "&Add new entry"
+msgstr "新增新條目(&A)"
+
+msgid "&Audio API"
+msgstr "音訊 API(&A)"
+
+msgid "&Audio AUX only"
+msgstr "僅 AUX 音訊(&A)"
+
+msgid "&Breakpoints"
+msgstr "斷點(&B)"
+
+msgid "&CPU"
+msgstr "CPU(&C)"
+
+msgid "&CafeOS modules logging"
+msgstr "CafeOS 模組記錄檔(&C)"
+
+msgid "&Check for updates"
+msgstr "檢查更新(&C)"
+
+msgid "&Chinese"
+msgstr "簡體中文(&C)"
+
+msgid "&Console language"
+msgstr "主機語言(&C)"
+
+msgid "&Copy"
+msgstr "複製(&C)"
+
+msgid "&Coreinit File-Access"
+msgstr "&Coreinit 資料訪問"
+
+msgid "&Coreinit Logging (OSReport/OSConsole)"
+msgstr "&Coreinit 記錄檔記錄 (OSReport/OSConsole)"
+
+msgid "&Coreinit MP API"
+msgstr "&Coreinit MP API"
+
+msgid "&Coreinit Memory API"
+msgstr "&Coreinit 記憶體 API"
+
+msgid "&Coreinit Thread API"
+msgstr "&Coreinit 執行緒 API"
+
+msgid "&Coreinit Thread-Synchronization API"
+msgstr "&Coreinit 執行緒同步 API"
+
+msgid "&DLC directory"
+msgstr "DLC 目錄(&D)"
+
+msgid "&Debug"
+msgstr "除錯(&D)"
+
+msgid "&Decrement"
+msgstr "減少(&D)"
+
+msgid "&Delete"
+msgstr "刪除(&D)"
+
+msgid "&Download"
+msgstr "下載(&D)"
+
+msgid "&Download Manager"
+msgstr "下載管理器(&D)"
+
+msgid "&Dump"
+msgstr "轉儲(&D)"
+
+msgid "&Dump current RAM"
+msgstr "轉儲當前 RAM(&D)"
+
+msgid "&Dutch"
+msgstr "荷蘭語(&D)"
+
+msgid "&Edit game profile"
+msgstr "編輯遊戲設定檔(&E)"
+
+msgid "&Edit graphic packs"
+msgstr "編輯圖形外掛(&E)"
+
+msgid "&Edit name"
+msgstr "編輯名稱(&E)"
+
+msgid "&Emulated USB Devices"
+msgstr "模擬 USB 裝置(&E)"
+
+msgid "&English"
+msgstr "英語(&E)"
+
+msgid "&Exit"
+msgstr "退出(&E)"
+
+msgid "&Favorite"
+msgstr "收藏並置頂(&F)"
+
+msgid "&File"
+msgstr "檔案(&F)"
+
+msgid "&French"
+msgstr "法語(&F)"
+
+msgid "&Fullscreen"
+msgstr "全屏(&F)"
+
+msgid "&GX2 API"
+msgstr "&GX2 API"
+
+msgid "&Game directory"
+msgstr "遊戲目錄(&G)"
+
+msgid "&General settings"
+msgstr "通用設定(&G)"
+
+msgid "&German"
+msgstr "德語(&G)"
+
+msgid "&Getting started"
+msgstr "執行歡迎向導(&G)"
+
+msgid "&Goto Disasm"
+msgstr "跳轉到反編譯器 | &Goto Disasm"
+
+msgid "&Graphic pack patches"
+msgstr "圖形外掛補丁(&G)"
+
+msgid "&Graphic packs"
+msgstr "圖形外掛(&G)"
+
+msgid "&H264 API"
+msgstr "&H264 API"
+
+msgid "&Help"
+msgstr "幫助(&H)"
+
+msgid "&Increment"
+msgstr "增加(&I)"
+
+msgid "&Input API"
+msgstr "輸入 API(&I)"
+
+msgid "&Input settings"
+msgstr "輸入設定(&I)"
+
+msgid "&Install game title, update or DLC..."
+msgstr "安裝檔案、升級檔或 DLC(&I)..."
+
+msgid "&Invalid API usage"
+msgstr "無效 API 使用(&I)"
+
+msgid "&Italian"
+msgstr "義大利語(&I)"
+
+msgid "&Japanese"
+msgstr "日語(&J)"
+
+msgid "&Korean"
+msgstr "韓語(&K)"
+
+msgid "&Launch title"
+msgstr "載入檔案(&L)"
+
+msgid "&Launch with GDB stub"
+msgstr "使用 GDB 存根啟動(&L)"
+
+msgid "&Load..."
+msgstr "載入(&L)..."
+
+msgid "&Log PPC context for API"
+msgstr "為 API 記錄 PPC 上下文(&L)"
+
+msgid "&Logging"
+msgstr "記錄記錄檔(&L)"
+
+msgid "&Memory Dump"
+msgstr "記憶體轉儲(&M)"
+
+msgid "&Memory searcher"
+msgstr "記憶體搜尋器(&M)"
+
+msgid "&NFC"
+msgstr "NFC(&N)"
+
+msgid "&NN NFP"
+msgstr "&NN NFP"
+
+msgid "&Open Cemu folder"
+msgstr "開啟 Cemu 資料夾(&O)"
+
+msgid "&Open MLC folder"
+msgstr "開啟 MLC 資料夾(&O)"
+
+msgid "&Open directory"
+msgstr "開啟目錄(&O)"
+
+msgid "&Open logging window"
+msgstr "開啟記錄視窗(&O)"
+
+msgid "&OpenGL debug output"
+msgstr "OpenGL 除錯輸出(&O)"
+
+msgid "&Options"
+msgstr "選項(&O)"
+
+msgid "&Options below are for experts. Leave off if unsure"
+msgstr "以下選項適用於專家。如果不確定，請忽略(&O)"
+
+msgid "&Pin to main window"
+msgstr "貼靠於主視窗(&P)"
+
+msgid "&Portuguese"
+msgstr "葡萄牙語(&P)"
+
+msgid "&Refresh game list"
+msgstr "重新整理遊戲列表(&R)"
+
+msgid "&Registers"
+msgstr "暫存器(&R)"
+
+msgid "&Remove entry"
+msgstr "移除條目(&R)"
+
+msgid "&Render upside-down"
+msgstr "上下反轉渲染(&R)"
+
+msgid "&Resume"
+msgstr "恢復(&R)"
+
+msgid "&Retry"
+msgstr "重試(&R)"
+
+msgid "&Russian"
+msgstr "俄語(&R)"
+
+msgid "&Save API"
+msgstr "儲存 API(&S)"
+
+msgid "&Save directory"
+msgstr "存檔目錄(&S)"
+
+msgid "&Scan NFC tag from file"
+msgstr "載入 NFC 檔案(&S)"
+
+msgid "&Separate GamePad view"
+msgstr "單獨 GamePad 視窗(&S)"
+
+msgid "&Shaders"
+msgstr "著色器(&S)"
+
+msgid "&Show frame profiler"
+msgstr "顯示幀分析器(&S)"
+
+msgid "&Socket API"
+msgstr "套接 API(&S)"
+
+msgid "&Spanish"
+msgstr "西班牙語(&S)"
+
+msgid "&Start"
+msgstr "啟動(&S)"
+
+msgid "&Symbols"
+msgstr "符號(&S)"
+
+msgid "&Taiwanese"
+msgstr "繁體中文(&T)"
+
+msgid "&Texture cache warnings"
+msgstr "紋理快取警告(&T)"
+
+msgid "&Texture readback"
+msgstr "紋理回讀(&T)"
+
+msgid "&Textures"
+msgstr "紋理(&T)"
+
+msgid "&Timer speed"
+msgstr "時鐘速度(&T)"
+
+msgid "&Title Manager"
+msgstr "標題管理器(&T)"
+
+msgid "&Tools"
+msgstr "工具(&T)"
+
+msgid "&Unsupported API calls"
+msgstr "不支援的 API 呼叫(&U)"
+
+msgid "&Update directory"
+msgstr "更新檔目錄(&U)"
+
+msgid "&Verify integrity of game files"
+msgstr "驗證遊戲檔案的完整性(&V)"
+
+msgid "&View PPC debugger"
+msgstr "檢視 PPC 偵錯程式(&V)"
+
+msgid "&View PPC threads"
+msgstr "檢視 PPC 執行緒(&V)"
+
+msgid "&View audio debugger"
+msgstr "檢視音訊偵錯程式(&V)"
+
+msgid "&View texture cache info"
+msgstr "檢視紋理快取資訊(&V)"
+
+msgid "&Vulkan validation layer (slow)"
+msgstr "Vulkan 驗證層 (慢速)(&V)"
+
+msgid "&Wiki page"
+msgstr "Wiki 頁面(&W)"
+
+msgid "&Window"
+msgstr "視窗(&W)"
+
+msgid "&Zero"
+msgstr "零(&Z)"
+
+msgid "&nlibcurl HTTP/HTTPS requests"
+msgstr "&nlibcurl HTTP/HTTPS 請求"
+
+msgid "(optional)"
+msgstr "(可選的)"
+
+msgid "2x is the smoothest to run. Higher multipliers need a faster GPU."
+msgstr "2x 運作最流暢；較高的倍率需要更強效的 GPU。"
+
+msgid "<profile name>"
+msgstr "<設定檔名稱>"
+
+msgid "> no modules loaded"
+msgstr "> 無載入模組"
+
+msgid "> unknown module"
+msgstr "> 未知模組"
+
+msgid "A button in the panel that cycles the frame generation multiplier between x2, x3 and x4"
+msgstr "面板中的按鈕，可在 x2、x3 與 x4 之間循環切換影格生成倍率"
+
+msgid "A button in the panel that opens the in-game quick menu"
+msgstr "面板中的按鈕，用於開啟遊戲中快捷選單"
+
+msgid "A button in the panel that pauses and resumes the game"
+msgstr "面板中的按鈕，用於暫停與繼續遊戲"
+
+msgid "A button in the panel that pauses the game and opens the emulator settings"
+msgstr "面板中的按鈕，用於暫停遊戲並開啟模擬器設定"
+
+msgid "A button in the panel that turns frame generation on and off"
+msgstr "面板中的按鈕，用於開啟或關閉影格生成"
+
+msgid "A custom mlc path from a previous Cemu installation has been found and filled in."
+msgstr "當前從舊的 Cemu 中找到了一個自定義的 MLC 路徑，已為您自動加入。"
+
+msgid "A regular controller without the touch screen. Some games need the GamePad"
+msgstr "不含觸控螢幕的一般控制器；部分遊戲需要 GamePad 才能遊玩"
+
+msgid "AMD FSR 1"
+msgstr "AMD FSR 1"
+
+msgid "API"
+msgstr "API"
+
+msgid "AX voice viewer"
+msgstr "AX 聲音檢視器"
+
+msgid "About Cemu"
+msgstr "關於 Cemu"
+
+msgid "About title"
+msgstr "關於標題"
+
+msgid "Above"
+msgstr "上方"
+
+msgid "Account"
+msgstr "帳號"
+
+msgid "Account information"
+msgstr "帳號資訊"
+
+msgid "Account name may not be empty!"
+msgstr "帳號名不能為空！"
+
+msgid "Account settings"
+msgstr "帳號設定"
+
+msgid "AccountId missing (The account is not connected to a NNID)"
+msgstr "AccountId 丟失 (帳號未連線到 NNID)"
+
+msgid "AccountId missing (The account is not connected to a NNID/PNID)"
+msgstr "缺少 AccountId（此帳號尚未連結 NNID/PNID）"
+
+msgid "AccountPasswordCache is empty (The remember password option on your Wii U must be enabled for this account before dumping it)"
+msgstr "AccountPasswordCache 為空 (在轉儲此帳號之前， 必須在 Wii U 上為此帳號啟用記住密碼選項)"
+
+msgid "Accurate barriers"
+msgstr "精確同步屏障"
+
+msgid "Accurate barriers are off"
+msgstr "精確同步屏障 已關閉"
+
+msgid "Active"
+msgstr "啟用中"
+
+msgid "Active account"
+msgstr "當前帳號"
+
+msgid "Active preset"
+msgstr "已啟用預設"
+
+msgid "Add"
+msgstr "新增"
+
+msgid "Add a controller"
+msgstr "新增控制器"
+
+msgid "Add another folder"
+msgstr "新增其他資料夾"
+
+msgid "Add game path"
+msgstr "新增遊戲路徑"
+
+msgid "Add input API"
+msgstr "新增輸入 API"
+
+msgid "Add the root directory of your game(s). It will scan all directories in it for games"
+msgstr "新增您的遊戲的根目錄。 它將掃描其中的所有目錄以查詢遊戲"
+
+msgid "Added folders"
+msgstr "已新增的資料夾"
+
+msgid "Additional options"
+msgstr "額外設定"
+
+msgid "Address"
+msgstr "地址"
+
+msgid "Adds a button that cycles the frame generation multiplier between x2, x3 and x4"
+msgstr "新增一個可在 x2、x3 與 x4 之間切換影格生成倍率的按鈕"
+
+msgid "Adds a button that opens the in-game quick menu with the settings, screens, toolbar, GamePad crop and exit"
+msgstr "新增一個開啟遊戲中快捷選單的按鈕（含設定、螢幕、工具列、GamePad 裁切與離開遊戲）"
+
+msgid "Adds a button that pauses and resumes the game"
+msgstr "新增一個暫停與繼續遊戲的按鈕"
+
+msgid "Adds a button that pauses the game and opens the emulator settings"
+msgstr "新增一個暫停遊戲並開啟模擬器設定的按鈕"
+
+msgid "Adds a button that turns frame generation on and off during the game. This does not enable frame generation by itself"
+msgstr "新增一個在遊戲中切換影格生成開關的按鈕（此開關本身不會自動啟用影格生成）"
+
+msgid "Adds a game path to scan for games displayed in the game list\nIf you have unpacked games, make sure to select the root folder of a game"
+msgstr "新增遊戲路徑以掃描遊戲\n如果您已解壓遊戲，請確保選擇遊戲的根資料夾"
+
+msgid "Advanced"
+msgstr "進階"
+
+msgid "All Wii U files (*.wud, *.wux, *.wua, *.iso, *.rpx, *.elf)"
+msgstr "所有 Wii U 檔案 (*.wud, *.wux, *.wua, *.iso, *.rpx, *.elf)"
+
+msgid "All files (*.*)"
+msgstr "所有檔案 (*.*)"
+
+msgid "All inputs are bound to {0}"
+msgstr "所有輸入已綁定至 {0}"
+
+msgid "Applying update..."
+msgstr "正在應用更新..."
+
+msgid "Are you really sure that you want to delete the following file:\n{}"
+msgstr "您確定要刪除以下檔案嗎？\n{}"
+
+msgid "Are you really sure that you want to delete the following folder:\n{}"
+msgstr "您真的確定要刪除以下資料夾嗎？\n{}"
+
+msgid "Are you really sure that you want to delete the save entry for {}"
+msgstr "真的確定要刪除 {} 的存檔條目嗎？"
+
+msgid "Are you really sure you want to delete the following entry?"
+msgstr "您確定要刪除以下項目嗎？"
+
+msgid "Are you sure you want to delete the account {0} with id {1}?"
+msgstr "您確定要刪除 ID 為 {1} 的帳號 {0} 嗎？"
+
+msgid "Are you sure you want to delete the account {} with id {:x}?"
+msgstr "您確定要刪除 ID 為 {:x} 的帳號 {} 嗎？"
+
+msgid "Are you sure you want to exit?"
+msgstr "您確定要結束嗎？"
+
+msgid "Async shader compile"
+msgstr "非同步著色器編譯"
+
+msgid "At least one issue has been found"
+msgstr "至少發現了一個問題"
+
+msgid "Audio"
+msgstr "音訊"
+
+msgid "Audio settings"
+msgstr "音訊設定"
+
+msgid "Australia"
+msgstr "澳大利亞"
+
+msgid "Author"
+msgstr "作者"
+
+msgid "Auto"
+msgstr "自動"
+
+msgid "Auto (recommended)"
+msgstr "自動 (推薦)"
+
+msgid "Auto refresh"
+msgstr "自動重新整理"
+
+msgid "Automatically check for updates"
+msgstr "自動檢查更新"
+
+msgid "Automatically checks for new cemu versions on startup"
+msgstr "啟動時自動檢查新的 Cemu 版本"
+
+msgid "Axis"
+msgstr "軸向"
+
+msgid "Back"
+msgstr "返回"
+
+msgid "Back to game"
+msgstr "返回遊戲"
+
+msgid "Back to games"
+msgstr "返回遊戲列表"
+
+msgid "Base"
+msgstr "基底"
+
+msgid "Base game"
+msgstr "遊戲本體"
+
+msgid "Base game: Not installed"
+msgstr "遊戲本體：未安裝"
+
+msgid "Base game: {}"
+msgstr "遊戲本體：{}"
+
+msgid "Battery"
+msgstr "電池"
+
+msgid "Battery level and charging state"
+msgstr "電池電量與充電狀態"
+
+msgid "Below"
+msgstr "下方"
+
+msgid "Bicubic"
+msgstr "雙三線"
+
+msgid "Bilinear"
+msgstr "雙線性"
+
+msgid "Binds every input to the controller in use at once, single inputs can still be changed below"
+msgstr "一次將所有按鍵綁定到目前使用的控制器，之後仍可在下方個別修改"
+
+msgid "Birthday"
+msgstr "生日"
+
+msgid "Black, like the Wii U Deluxe"
+msgstr "黑色（如同 Wii U 豪華版）"
+
+msgid "Blow mic"
+msgstr "麥克風吹氣"
+
+msgid "Boost priority (-1)"
+msgstr "提升優先順序 (-1)"
+
+msgid "Boost priority (-5)"
+msgstr "提升優先順序 (-5)"
+
+msgid "Both screens"
+msgstr "雙螢幕"
+
+msgid "Bottom"
+msgstr "底部"
+
+msgid "Bottom center"
+msgstr "底部居中"
+
+msgid "Bottom left"
+msgstr "左下角"
+
+msgid "Bottom right"
+msgstr "右下角"
+
+msgid "Break (F5)"
+msgstr "中斷 (F5)"
+
+msgid "Break on &entry point"
+msgstr "在入口點處中斷(&E)"
+
+msgid "Breakpoints"
+msgstr "斷點"
+
+msgid "Browse"
+msgstr "瀏覽"
+
+msgid "Button combinations to open the quick menu, exit the game and more"
+msgstr "開啟快捷選單、離開遊戲等功能的組合鍵"
+
+msgid "Buttons"
+msgstr "按鍵"
+
+msgid "Buttons and sticks"
+msgstr "按鍵與搖桿"
+
+msgid "Buttons and sticks drawn on top of the game, for when no controller is around"
+msgstr "顯示在遊戲畫面上的虛擬按鍵與搖桿，方便沒有實體控制器時使用"
+
+msgid "CPU"
+msgstr "CPU"
+
+msgid "CPU and GPU temperature, falls back to the battery temperature"
+msgstr "CPU 與 GPU 溫度（若無法取得則改顯示電池溫度）"
+
+msgid "CPU mode"
+msgstr "CPU 模式"
+
+msgid "CPU per core usage"
+msgstr "CPU 各核心使用率"
+
+msgid "CPU usage"
+msgstr "CPU 使用率"
+
+msgid "CPU usage of Cemu in percent"
+msgstr "Cemu 的 CPU 使用率 (%)"
+
+msgid "Calibrate"
+msgstr "校準"
+
+msgid "Can't delete the only account!"
+msgstr "無法刪除唯一的帳號！"
+
+msgid "Can't open file to write!"
+msgstr "無法開啟要寫入的檔案！"
+
+msgid "Can't open file!"
+msgstr "無法開啟檔案！"
+
+msgid "Can't parse json file!"
+msgstr "無法解析 JSON 檔案！"
+
+msgid "Can't write to file: {}"
+msgstr "寫入檔案失敗：{}"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Cancel compressing title"
+msgstr "取消壓縮標題"
+
+msgid "Cancel installing title"
+msgstr "取消安裝標題"
+
+msgid "Cannot create file"
+msgstr "無法建立檔案"
+
+msgid "Cannot open file"
+msgstr "無法開啟檔案"
+
+msgid "Cannot write file. Disk full?"
+msgstr "無法寫入檔案。您的磁碟滿了嗎？"
+
+msgid "Cemu\nVersion {0}\nCompiled on {1}\nOriginal authors: {2}"
+msgstr "Cemu\n版本 {0}\n編譯於 {1}\n原始作者： {2}"
+
+msgid "Cemu Plus Setup"
+msgstr "Cemu Plus 設定精靈"
+
+msgid "Cemu Plus reads WUA, WUD, WUX and RPX files and extracted game folders. You can add more folders later in Settings > General settings > Game paths."
+msgstr "Cemu Plus 可讀取 WUA、WUD、WUX、RPX 檔案與已解壓縮的遊戲資料夾。你之後也能在「設定 > 一般設定 > 遊戲路徑」新增更多資料夾。"
+
+msgid "Cemu RAM usage in MB"
+msgstr "Cemu 的記憶體使用量 (MB)"
+
+msgid "Cemu can't write to its directory.\nPlease move it to a different location or run Cemu as administrator!"
+msgstr "Cemu 無法寫入它的目錄。\n請將其移動到其他位置，或以 管理員身份 執行 Cemu！"
+
+msgid "Cemu can't write to the selected mlc path!\nDo you want to select another path?"
+msgstr "Cemu 無法寫入選擇的 MLC 路徑！\n您想嘗試選擇其他路徑嗎？"
+
+msgid "Cemu is a Wii U emulator.\n\nWii and Wii U are trademarks of Nintendo.\nCemu is not affiliated with Nintendo."
+msgstr "Cemu 是一款 Wii U 模擬器。\n\nWii 與 Wii U 為任天堂（Nintendo）之商標。\nCemu 與任天堂並無任何關聯。"
+
+msgid "Cemu must be restarted to apply the selected UI language."
+msgstr "重啟 Cemu 才能應用所選的 UI 語言。"
+
+msgid "Cemu update"
+msgstr "Cemu 更新"
+
+msgid "Cemu will remember your custom mlc path in %LOCALAPPDATA%/Cemu for new installations."
+msgstr "對於新的安裝，Cemu 將記住您在 %LOCALAPPDATA%/Cemu 中的自定義 MLC 路徑。"
+
+msgid "Center"
+msgstr "置中"
+
+msgid "Centered splits the free space into two thin bars, so the toolbar has less room. Top or Bottom keep it in one big bar."
+msgstr "「置中」會將剩餘空間分成兩條窄邊，工具列空間較小；「頂部」或「底部」則會合併為一條較寬的工具列。"
+
+msgid "Change"
+msgstr "更改"
+
+msgid "Changelog"
+msgstr "更改記錄檔"
+
+msgid "Changes the interface language of Cemu\nAvailable languages are stored in the translation directory\nA restart will be required after changing the language"
+msgstr "更改 Cemu 的介面語言\n可用語言儲存在翻譯目錄中\n更改語言後需要重新啟動"
+
+msgid "Changes the port that the GDB stub will use, which you can use by either starting Cemu with the --enable-gdbstub option or by enabling it the Debug tab."
+msgstr "更改 GDB 存根將使用的埠，您可以透過使用 enable-gdbstub 選項啟動 Cemu 或在“除錯”選項卡中啟用它來使用該埠。"
+
+msgid "Channels"
+msgstr "聲道"
+
+msgid "Checking"
+msgstr "正在檢查"
+
+msgid "Checking for latest version..."
+msgstr "正在檢查最新版本..."
+
+msgid "Checking the file..."
+msgstr "正在檢查檔案..."
+
+msgid "Checking version..."
+msgstr "檢查版本中..."
+
+msgid "China"
+msgstr "中國"
+
+msgid "Chinese"
+msgstr "簡體中文"
+
+msgid "Choose a custom folder to enable manual import and export"
+msgstr "選擇自訂資料夾以啟用手動匯入與匯出"
+
+msgid "Choose a custom folder to enable save sync"
+msgstr "選擇自訂資料夾以啟用存檔同步"
+
+msgid "Choose a folder for portable Cemu data. Game saves sync automatically; other data syncs manually."
+msgstr "選擇便攜式 Cemu 資料資料夾。遊戲存檔會自動同步，其他資料需手動同步。"
+
+msgid "Choose custom root"
+msgstr "選擇自訂根目錄"
+
+msgid "Choose how controller 1 plays first"
+msgstr "先選擇控制器 1 的遊玩方式"
+
+msgid "Choose how you play and set up all the buttons of your controller in one go."
+msgstr "選擇遊玩方式並一次完成控制器的所有按鍵設定。"
+
+msgid "Choose what appears in the toolbar. These switches only add or remove items from the toolbar, they do not turn the features themselves on or off."
+msgstr "選擇要顯示在工具列上的項目。這些開關只控制工具列顯示與否，不會直接開啟或關閉功能本身。"
+
+msgid "Choose where Cemu stores saves, MLC, settings and cache"
+msgstr "選擇 Cemu 儲存存檔、MLC、設定與快取的路徑"
+
+msgid "Choose your games folder"
+msgstr "選擇遊戲資料夾"
+
+msgid "Classic"
+msgstr "Classic"
+
+msgid "Clear"
+msgstr "清除"
+
+msgid "Clear custom path"
+msgstr "清除自定義路徑"
+
+msgid "Close"
+msgstr "關閉"
+
+msgid "Close emulation before changing data storage or importing manual data."
+msgstr "在變更資料儲存位置或手動匯入資料前，請先關閉遊戲模擬。"
+
+msgid "Close emulation before deleting the previous data location."
+msgstr "在刪除先前的資料路徑前請先關閉遊戲模擬。"
+
+msgid "Close emulation before exporting manual data."
+msgstr "在匯出資料前請先關閉遊戲模擬。"
+
+msgid "Close emulation before importing saves."
+msgstr "在匯入存檔前請先關閉遊戲模擬。"
+
+msgid "Collecting list of files..."
+msgstr "收集檔案列表中..."
+
+msgid "Comment"
+msgstr "註釋"
+
+msgid "Complete"
+msgstr "完成"
+
+msgid "Compressing title"
+msgstr "正在壓縮標題"
+
+msgid "Configure input"
+msgstr "設定輸入"
+
+msgid "Configuring custom root..."
+msgstr "正在設定自訂根目錄..."
+
+msgid "Confirmation"
+msgstr "確認資訊"
+
+msgid "Connect"
+msgstr "連線"
+
+msgid "Connect a controller to change them"
+msgstr "請連接控制器以進行變更"
+
+msgid "Connect a controller to set its rumble"
+msgstr "請連接控制器以設定震動"
+
+msgid "Connect a controller, or turn on the touch controls below. Built-in controls of handhelds show up here as a controller."
+msgstr "請連接控制器，或在下方開啟觸控控制。掌機的內建按鍵也會在此顯示為控制器。"
+
+msgid "Connect to a custom Network Service (configured via network_services.xml)"
+msgstr "連線到自定義網路服務（透過 network_services.xml 設定）"
+
+msgid "Connect to the Pretendo Network Service"
+msgstr "連線到 Pretendo 網路服務"
+
+msgid "Connect to the official Nintendo Network Service"
+msgstr "連線到官方 Nintendo 網路服務"
+
+msgid "Connect to which Network Service"
+msgstr "連線到哪個網路服務"
+
+msgid "Connected extension"
+msgstr "已連線擴充套件"
+
+msgid "Connected. Right click entries in the list to start downloading"
+msgstr "已連線。右鍵單擊列表中的條目即可開始下載"
+
+msgid "Console language"
+msgstr "主機語言"
+
+msgid "Control"
+msgstr "控制"
+
+msgid "Controller"
+msgstr "控制器"
+
+msgid "Controller 1 plays as"
+msgstr "控制器 1 模擬類型"
+
+msgid "Controller has no motion sensors"
+msgstr "控制器無體感感應器"
+
+msgid "Controller in use"
+msgstr "目前使用的控制器"
+
+msgid "Controller on the second screen"
+msgstr "第二螢幕上的控制器"
+
+msgid "Controller profiles"
+msgstr "控制器設定檔"
+
+msgid "Controller settings"
+msgstr "控制器設定"
+
+msgid "Controller {0}"
+msgstr "控制器 {0}"
+
+msgid "Controller {}"
+msgstr "控制器 {}"
+
+msgid "Controllers"
+msgstr "控制器"
+
+msgid "Controllers, motion, rumble, profiles and hotkeys"
+msgstr "控制器、體感、震動、設定檔與快捷鍵"
+
+msgid "Controls"
+msgstr "控制設定"
+
+msgid "Controls the accuracy of floating point multiplication in shaders"
+msgstr "控制著色器中浮點數乘法的精確度"
+
+msgid "Controls the amount of buffered audio data\nHigher values will create a delay in audio playback, but may avoid audio problems when emulation is too slow"
+msgstr "控制緩衝的音訊資料量\n較高的值會在音訊播放時產生延遲，但是可以避免模擬速度太慢時的音訊問題"
+
+msgid "Controls the notification position while playing"
+msgstr "控制遊戲中通知的顯示位置"
+
+msgid "Controls the output aspect ratio when it doesn't match the ratio of the game"
+msgstr "螢幕比例與遊戲比例不匹配時控制輸出的縱橫比"
+
+msgid "Controls the overlay which displays technical information while playing"
+msgstr "控制遊戲中顯示統計資訊的疊加層的位置"
+
+msgid "Controls the vsync state"
+msgstr "控制垂直同步狀態"
+
+msgid "Conversion failed\n"
+msgstr "轉換失敗\n"
+
+msgid "Conversion finished\n"
+msgstr "轉換完成\n"
+
+msgid "Convert to WUA"
+msgstr "轉換為 WUA"
+
+msgid "Convert to compressed Wii U archive (.wua)"
+msgstr "轉換為壓縮的 Wii U 檔案檔案 (.wua)"
+
+msgid "Converting files..."
+msgstr "轉換檔案中..."
+
+msgid "Copied to clipboard"
+msgstr "已複製到剪貼簿"
+
+msgid "Copy Lossless.dll from that folder to this device."
+msgstr "將該資料夾中的 Lossless.dll 複製到此裝置。"
+
+msgid "Copy game saves from the custom folder into Cemu."
+msgstr "從自訂資料夾將遊戲存檔複製至 Cemu。"
+
+msgid "Copy settings, controller profiles, and keys from the custom folder. Saves, games, updates, graphic packs, logs, and shader cache are not copied."
+msgstr "從自訂資料夾複製設定、控制器設定檔與金鑰。存檔、遊戲、更新檔、圖形包、記錄檔與著色器快取不會被複製。"
+
+msgid "Copy settings, controller profiles, and keys to the custom folder. Saves, games, updates, graphic packs, logs, and shader cache are not copied."
+msgstr "將設定、控制器設定檔與金鑰複製至自訂資料夾。存檔、遊戲、更新檔、圖形包、記錄檔與著色器快取不會被複製。"
+
+msgid "Copy the latest game saves to the custom folder."
+msgstr "將最新的遊戲存檔複製到自訂資料夾。"
+
+msgid "Could not decrypt title because title.tik is missing."
+msgstr "由於缺少 title.tik，無法解密標題。"
+
+msgid "Could not decrypt title. Make sure that keys.txt contains the correct disc key for this title."
+msgstr "無法解密標題。請確認 keys.txt 中包含該標題正確的光碟金鑰。"
+
+msgid "Couldn't create a required cemu directory or file!\n\nError: {0}"
+msgstr "無法建立所需的 Cemu 目錄或檔案！\n\n錯誤： {0}"
+
+msgid "Couldn't create a required mlc01 subfolder or file!\n\nError: {0}\nTarget path:\n{1}"
+msgstr "無法建立所需的 mlc01 子資料夾或檔案！\n\n錯誤： {0}\n目標路徑：\n{1}"
+
+msgid "Couldn't create shortcut for game"
+msgstr "無法為遊戲建立捷徑"
+
+msgid "Couldn't download the update!"
+msgstr "無法下載更新！"
+
+msgid "Counting files..."
+msgstr "統計檔案中..."
+
+msgid "Country"
+msgstr "國家與地區"
+
+msgid "Crash dump"
+msgstr "崩潰時轉儲"
+
+msgid "Create"
+msgstr "建立"
+
+msgid "Create Infinity Figure file"
+msgstr "建立無限圖形檔案"
+
+msgid "Create Skylander file"
+msgstr "建立 Skylander 檔案"
+
+msgid "Create memory breakpoint (read)"
+msgstr "建立記憶體斷點 (讀取)"
+
+msgid "Create memory breakpoint (write)"
+msgstr "建立記憶體斷點 (寫入)"
+
+msgid "Create new account"
+msgstr "建立新帳號"
+
+msgid "Create shortcut"
+msgstr "建立捷徑"
+
+msgid "Creates a dump when Cemu crashes\nOnly enable when requested by a developer!\nThe Full option will create a very large dump file (includes a full RAM dump of the Cemu process)"
+msgstr "將在 Cemu 崩潰時建立轉儲\n僅在開發者要求時啟用！\n“完整” 選項將建立一個巨大的轉儲檔案 (包含 Cemu 程式的完整記憶體轉儲)"
+
+msgid "Crop left and right"
+msgstr "裁切左右兩側"
+
+msgid "Crop the GamePad image"
+msgstr "裁切 GamePad 畫面"
+
+msgid "Current choice"
+msgstr "目前選擇"
+
+msgid "Current file:"
+msgstr "當前檔案："
+
+msgid "Current storage"
+msgstr "目前儲存路徑"
+
+msgid "Currently active downloads will continue in the background."
+msgstr "當前進行的下載任務將在後臺繼續執行。"
+
+msgid "Custom"
+msgstr "自定義"
+
+msgid "Custom MLC path"
+msgstr "自定義 MLC 路徑"
+
+msgid "Custom driver"
+msgstr "自訂驅動程式"
+
+msgid "Custom drivers"
+msgstr "自訂驅動程式"
+
+msgid "Custom folder"
+msgstr "自訂資料夾"
+
+msgid "Custom mlc01 path"
+msgstr "自定義 mlc01 路徑"
+
+msgid "Custom root configured. Restart Cemu before launching games from the new location."
+msgstr "自訂根目錄已設定。在從新路徑啟動遊戲前，請先重新啟動 Cemu。"
+
+msgid "Custom root is not available. Cemu is using the local mirror until SAF access returns."
+msgstr "自訂根目錄無法存取。在 SAF 權限恢復前，Cemu 將使用本機鏡像。"
+
+msgid "Custom root is not available. Save data remains in the local mirror."
+msgstr "自訂根目錄無法存取。存檔資料仍保留在本機鏡像中。"
+
+msgid "Custom root is not available. Unable to export manual data."
+msgstr "自訂根目錄無法存取。無法匯出手動資料。"
+
+msgid "Custom root mirror cannot be nested inside the current data root."
+msgstr "自訂根目錄鏡像不可巢狀置於目前的資料根目錄內部。"
+
+msgid "Customize for this game"
+msgstr "針對此遊戲自訂"
+
+msgid "Cuts the borders of the GamePad image so the middle of it gets bigger on your second screen. Useful for games that keep the important things near the center. What is cut off cannot be seen or touched."
+msgstr "裁切 GamePad 畫面邊緣，讓中央區域在第二螢幕上顯示得更大。適合主要內容集中在畫面中央的遊戲；被裁切的部分將無法顯示或觸控。"
+
+msgid "D-pad"
+msgstr "十字鍵"
+
+msgid "DLC"
+msgstr "DLC"
+
+msgid "DLC: Not installed"
+msgstr "DLC：未安裝"
+
+msgid "DLC: {}"
+msgstr "DLC：{}"
+
+msgid "Data storage"
+msgstr "資料儲存位置"
+
+msgid "Deadzone"
+msgstr "死區"
+
+msgid "Deadzone and range of {0}"
+msgstr "{0} 的死區與範圍"
+
+msgid "Debug"
+msgstr "除錯"
+
+msgid "Decrease priority (+1)"
+msgstr "降低優先順序 (+1)"
+
+msgid "Decrease priority (+5)"
+msgstr "降低優先順序 (+5)"
+
+msgid "Default"
+msgstr "預設"
+
+msgid "Default app storage configured. Restart Cemu before launching games from the new location."
+msgstr "已設定為預設應用程式儲存空間。在從新路徑啟動遊戲前，請先重新啟動 Cemu。"
+
+msgid "Delete"
+msgstr "刪除"
+
+msgid "Delete outdated cache file [recommended]"
+msgstr "刪除過期的快取檔案 [推薦]"
+
+msgid "Delete previous data location"
+msgstr "刪除先前的資料路徑"
+
+msgid "Delete the profile {0}?"
+msgstr "確定要刪除設定檔「{0}」嗎？"
+
+msgid "Deleted title entry"
+msgstr "已刪除標題項目"
+
+msgid "Deleting"
+msgstr "正在刪除"
+
+msgid "Deleting previous data location..."
+msgstr "正在刪除先前的資料路徑..."
+
+msgid "Deleting: {0}"
+msgstr "正在刪除：{0}"
+
+msgid "Demo"
+msgstr "演示"
+
+msgid "Description"
+msgstr "介紹"
+
+msgid "Device"
+msgstr "裝置"
+
+msgid "Device controller"
+msgstr "裝置控制器"
+
+msgid "Device settings"
+msgstr "裝置設定"
+
+msgid "Device temperature"
+msgstr "裝置溫度"
+
+msgid "Dimensions Figure Mover"
+msgstr "Dimensions 公仔移動器"
+
+msgid "Dimensions Toypad"
+msgstr "Dimensions 玩具感應座"
+
+msgid "Dimensions figure"
+msgstr "Dimensions 公仔"
+
+msgid "Dimensions figure creator"
+msgstr "Dimensions 公仔建立器"
+
+msgid "Dimensions figures"
+msgstr "Dimensions 公仔列表"
+
+msgid "Disable screen saver"
+msgstr "禁用螢幕保護程式"
+
+msgid "Disabled"
+msgstr "禁用"
+
+msgid "Disabling the accurate barriers option will lead to flickering graphics but may improve performance. It is highly recommended to leave it turned on"
+msgstr "關閉精確同步屏障選項會導致畫面閃爍，但可能提升效能。強烈建議保持開啟"
+
+msgid "Discord Presence"
+msgstr "在 Discord 中顯示"
+
+msgid "Displays internal debug information (Vulkan only)"
+msgstr "顯示內部除錯資訊 (僅 Vulkan)"
+
+msgid "Displays the active controller profile when starting a game"
+msgstr "啟動遊戲時顯示啟用的控制器設定檔"
+
+msgid "Displays the menu bar when Cemu is running in fullscreen mode and the mouse cursor is moved to the top"
+msgstr "當 Cemu 在全屏模式下執行並將滑鼠游標移到頂部時顯示選單欄"
+
+msgid "Do you really want to cancel compressing the title?"
+msgstr "您確定要取消壓縮此標題嗎？"
+
+msgid "Do you really want to cancel the installation process?\n\nCanceling the process will delete the applied files."
+msgstr "確定要取消安裝程序嗎？\n\n取消後將會刪除已套用的檔案。"
+
+msgid "Do you want to view the downloaded graphic packs?"
+msgstr "您想檢視已下載的圖形外掛嗎？"
+
+msgid "Don't own Lossless Scaling? Skip this step, everything else works without it."
+msgstr "沒有購買 Lossless Scaling？可以直接略過此步驟，其他功能皆可正常運作。"
+
+msgid "Don't show this again"
+msgstr "不要再展示這個視窗了"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "Double buffering"
+msgstr "雙重緩衝"
+
+msgid "Download Manager"
+msgstr "下載管理器"
+
+msgid "Download community graphic packs"
+msgstr "下載社群圖形外掛"
+
+msgid "Download failed"
+msgstr "下載失敗了"
+
+msgid "Download latest community graphic packs"
+msgstr "下載最新社群圖形外掛"
+
+msgid "Downloaded latest graphic packs"
+msgstr "已下載最新圖形包"
+
+msgid "Downloading"
+msgstr "下載中"
+
+msgid "Downloading account ticket"
+msgstr "下載帳號票證 (Tickets) 中"
+
+msgid "Downloading graphic packs..."
+msgstr "正在下載圖形外掛..."
+
+msgid "Downloading meta data"
+msgstr "下載後設資料中"
+
+msgid "Downloading system tickets..."
+msgstr "下載系統票證 (Tickets) 中..."
+
+msgid "Downloading ticket"
+msgstr "下載票證 (Tickets) 中"
+
+msgid "Downloading update..."
+msgstr "正在下載更新..."
+
+msgid "Downscale filter"
+msgstr "縮小過濾器"
+
+msgid "Downscaling filters are used when the game resolution is bigger than the window size"
+msgstr "當遊戲解析度大於視窗大小時，將使用縮小過濾器"
+
+msgid "Draw calls"
+msgstr "繪製呼叫（Draw calls）"
+
+msgid "Draw calls per frame"
+msgstr "每幀渲染呼叫"
+
+msgid "Driver already installed"
+msgstr "驅動程式已安裝"
+
+msgid "Driver installed successfully"
+msgstr "驅動程式安裝成功"
+
+msgid "Driver version"
+msgstr "驅動程式版本"
+
+msgid "Dutch"
+msgstr "荷蘭語"
+
+msgid "EXPERT OPTION\nControls the accuracy of floating point multiplication in shaders.\n\nRecommended: true"
+msgstr "專業選項\n控制著色器中浮點乘法的精度\n\n建議選項：開啟"
+
+msgid "EXPERT OPTION\nSet the maximum thread slice runtime (in virtual cycles)"
+msgstr "專業選項\n設定執行緒執行時間片的最大值 (以模擬CPU的時鐘週期為單位)"
+
+msgid "EXPERT OPTION\nThis option will load libraries from the cafeLibs directory"
+msgstr "專業選項\n該選項將從 cafeLibs 目錄載入庫"
+
+msgid "Edit controls"
+msgstr "編輯控制設定"
+
+msgid "Edit game profile"
+msgstr "編輯遊戲設定檔"
+
+msgid "Edit input positions"
+msgstr "編輯按鍵位置"
+
+msgid "Edit input size"
+msgstr "編輯按鍵大小"
+
+msgid "Edit inputs"
+msgstr "編輯按鍵"
+
+msgid "Email"
+msgstr "電子郵件"
+
+msgid "Emulate Dimensions Toypad"
+msgstr "模擬 Dimensions 玩具感應座"
+
+msgid "Emulate Infinity Base"
+msgstr "模擬無限基數"
+
+msgid "Emulate Skylander Portal"
+msgstr "模擬 Skylander 門戶"
+
+msgid "Emulated USB Devices"
+msgstr "模擬 USB 裝置"
+
+msgid "Emulated USB Devices settings"
+msgstr "模擬 USB 裝置設定"
+
+msgid "Emulated controller"
+msgstr "模擬控制器"
+
+msgid "Emulated controller: {0}"
+msgstr "模擬控制器：{0}"
+
+msgid "Enable audio output for the Wii U Gamepad"
+msgstr "啟用 Wii U Gamepad 音訊輸出"
+
+msgid "Enable audio output for the Wii U TV"
+msgstr "啟用 Wii U TV 音訊輸出"
+
+msgid "Enable frame generation"
+msgstr "啟用影格生成"
+
+msgid "Enable input overlay"
+msgstr "啟用虛擬按鍵覆蓋層"
+
+msgid "Enable motion"
+msgstr "啟用體感控制"
+
+msgid "Enable online mode"
+msgstr "啟用線上模式"
+
+msgid "Enable vibrate on touch"
+msgstr "啟用觸控震動"
+
+msgid "Enabled"
+msgstr "已啟用"
+
+msgid "Enables async shader and pipeline compilation. Reduces stutter at the cost of objects not rendering for a short time.\nVulkan only"
+msgstr "啟用非同步著色器與管線編譯，可減少卡頓，但部分物件可能會短暫未顯示。\n僅限 Vulkan"
+
+msgid "Enables the Discord Rich Presence feature\nYou will also need to enable it in the Discord settings itself!"
+msgstr "啟用 Discord Rich Presence 功能\n您還需要在 Discord 設定中啟用它！"
+
+msgid "End emulation"
+msgstr "停止模擬"
+
+msgid "English"
+msgstr "英語"
+
+msgid "Enter a custom game title"
+msgstr "輸入一個自定義的遊戲檔案"
+
+msgid "Enter a memory address"
+msgstr "輸入記憶體地址"
+
+msgid "Enter a new comment."
+msgstr "輸入新註釋。"
+
+msgid "Enter a new instruction."
+msgstr "輸入新指令。"
+
+msgid "Enter a new value."
+msgstr "輸入新值。"
+
+msgid "Enter a target address."
+msgstr "輸入目標地址。"
+
+msgid "Error"
+msgstr "錯誤"
+
+msgid "Error code"
+msgstr "錯誤程式碼"
+
+msgid "Error installing"
+msgstr "安裝時發生錯誤"
+
+msgid "Error when creating the extraction path:\n{}"
+msgstr "建立提取路徑時出錯：\n{}"
+
+msgid "Error when creating the zip for the save entry:\n{}"
+msgstr "為存檔條目建立 zip 壓縮時出錯：\n{}"
+
+msgid "Error when initializing Vulkan renderer:\n{}"
+msgstr "初始化 Vulkan 渲染器時出錯：\n{}"
+
+msgid "Error when opening the import zip file:\n{}"
+msgstr "開啟匯入的 zip 檔案中出錯：\n{}"
+
+msgid "Error when trying to add a directory to the zip:\n{}"
+msgstr "新增資料夾到 zip 壓縮時出錯：\n{}"
+
+msgid "Error when trying to add a file to the zip:\n{}"
+msgstr "新增檔案到 zip 壓縮時出錯：\n{}"
+
+msgid "Error when trying to add cemu_meta file to the zip:\n{}"
+msgstr "嘗試向壓縮包中新增 cemu_meta 檔案時發生錯誤：\n{}"
+
+msgid "Error when trying to delete the entry:\n{}"
+msgstr "刪除條目的過程中出錯：\n{}"
+
+msgid "Error when trying to delete the former save game:\n{}"
+msgstr "嘗試刪除以前的遊戲存檔時出錯：\n{}"
+
+msgid "Error when trying to delete the save directory:\n{}"
+msgstr "刪除存檔目錄時出錯：\n{}"
+
+msgid "Error when trying to move former title installation:\n{}"
+msgstr "嘗試移動此前的檔案安裝時出錯：\n{}"
+
+msgid "Error when trying to move the save game:\n{}"
+msgstr "移動存檔過程中出錯：\n{}"
+
+msgid "Error while converting"
+msgstr "轉換時發生錯誤"
+
+msgid "Error:"
+msgstr "錯誤："
+
+msgid "Europe"
+msgstr "歐洲"
+
+msgid "Everything you set up so far is kept. You can run the setup again any time from Settings > Setup wizard."
+msgstr "目前已完成的設定皆會保留。你隨時可以從「設定 > 設定精靈」重新執行設定。"
+
+msgid "Exit"
+msgstr "退出"
+
+msgid "Exit confirmation"
+msgstr "結束確認"
+
+msgid "Exit game"
+msgstr "離開遊戲"
+
+msgid "Exited input edit mode"
+msgstr "已退出按鍵編輯模式"
+
+msgid "Export"
+msgstr "匯出"
+
+msgid "Export checksum entry"
+msgstr "匯出 “校驗和” 條目"
+
+msgid "Export manual data"
+msgstr "手動匯出資料"
+
+msgid "Export successful"
+msgstr "匯出成功"
+
+msgid "Export the title checksum data to a local JSON file"
+msgstr "匯出 “檔案校驗和” 資料到一個本地的 JSON 檔案"
+
+msgid "Exporting manual data..."
+msgstr "正在匯出手動資料..."
+
+msgid "Exports the selected save entry as zip file"
+msgstr "將選定的存檔條目匯出為 zip 檔案"
+
+msgid "Extensions:"
+msgstr "擴充套件："
+
+msgid "External PAD screen"
+msgstr "外部 GamePad 螢幕"
+
+msgid "Extra"
+msgstr "額外"
+
+msgid "Extracting failed!"
+msgstr "提取失敗！"
+
+msgid "Extracting update..."
+msgstr "正在提取更新..."
+
+msgid "Extracting..."
+msgstr "解壓中..."
+
+msgid "FP view mode"
+msgstr "第一人稱視角模式"
+
+msgid "FPS"
+msgstr "幀速率"
+
+msgid "FSR/GSR sharpness"
+msgstr "FSR/GSR 銳利度"
+
+msgid "Failed creating renderer: {0}"
+msgstr "建立渲染器失敗：{0}"
+
+msgid "Failed creating surface: {0}"
+msgstr "建立介面失敗：{0}"
+
+msgid "Failed to connect to server"
+msgstr "未能連線到伺服器"
+
+msgid "Failed to create figure"
+msgstr "建立公仔失敗"
+
+msgid "Failed to delete title entry"
+msgstr "刪除標題項目失敗"
+
+msgid "Failed to download graphic packs"
+msgstr "下載圖形包失敗"
+
+msgid "Failed to initialize"
+msgstr "初始化失敗"
+
+msgid "Failed to install Lossless.dll: {0}"
+msgstr "安裝 Lossless.dll 失敗：{0}"
+
+msgid "Failed to install driver"
+msgstr "安裝驅動程式失敗"
+
+msgid "Failed to launch executable. Path: "
+msgstr "無法啟動可執行檔案。路徑為： "
+
+msgid "Failed to launch game."
+msgstr "無法啟動遊戲。"
+
+msgid "Failed to launch title"
+msgstr "啟動標題失敗"
+
+msgid "Failed to load figure"
+msgstr "載入公仔失敗"
+
+msgid "Failed to open Cemu folder"
+msgstr "開啟 Cemu 資料夾失敗"
+
+msgid "Failed to open log file"
+msgstr "開啟記錄檔失敗"
+
+msgid "Failed to query account status. Invalid account information?"
+msgstr "查詢帳號狀態失敗。帳號資訊是否無效？"
+
+msgid "Failed to request tickets (invalid NNID?)"
+msgstr "請求票證 (Tickets) 失敗了 (NNID 無效?)"
+
+msgid "Failed to run this title because the executable is damaged"
+msgstr "由於可執行檔案已損壞，無法執行檔案"
+
+msgid "Failed. Account does not have password set"
+msgstr "失敗了。帳號沒有設定密碼"
+
+msgid "Favorite"
+msgstr "最愛"
+
+msgid "Female"
+msgstr "女"
+
+msgid "Figure number"
+msgstr "公仔編號"
+
+msgid "Fill the black bars with the toolbar"
+msgstr "用工具列填滿黑邊空間"
+
+msgid "Fill the screen"
+msgstr "填滿螢幕"
+
+msgid "Filter"
+msgstr "過濾"
+
+msgid "Filter messages"
+msgstr "篩選資訊"
+
+msgid "Finalizing..."
+msgstr "最後處理中..."
+
+msgid "Finished converting"
+msgstr "轉換完成"
+
+msgid "Finished installing"
+msgstr "安裝完成"
+
+msgid "Fixed"
+msgstr "固定"
+
+msgid "Fixed multiplier"
+msgstr "固定倍率"
+
+msgid "Folder"
+msgstr "資料夾"
+
+msgid "Forces a given controller profile"
+msgstr "強制給定的控制器設定檔"
+
+msgid "Format"
+msgstr "格式"
+
+msgid "Formats"
+msgstr "格式"
+
+msgid "Found {0} games, {1} updates, {2} DLCs and {3} save entries"
+msgstr "發現 {0} 個遊戲, {1} 個更新檔, {2} 個 DLC，以及 {3} 個存檔條目"
+
+msgid "Frame generation"
+msgstr "影格生成（補幀）"
+
+msgid "Frame generation (Lossless Scaling)"
+msgstr "影格生成（Lossless Scaling）"
+
+msgid "Frame generation button"
+msgstr "影格生成按鈕"
+
+msgid "Frame generation is ready to use"
+msgstr "影格生成已準備就緒"
+
+msgid "Frame generation mode"
+msgstr "影格生成模式"
+
+msgid "Frame generation mode button"
+msgstr "影格生成倍率按鈕"
+
+msgid "Frame generation needs it, the toolbar buttons stay grayed out until then"
+msgstr "影格生成需要此檔案，未匯入前工具列按鈕會維持反灰"
+
+msgid "Frame generation uses the shaders of Lossless Scaling. Add Lossless.dll from your own copy of Lossless Scaling and this button will start working. It only takes a moment and the game stays paused while you do it."
+msgstr "影格生成使用 Lossless Scaling 的著色器。請匯入你所購買的 Lossless Scaling 中的 Lossless.dll，匯入期間遊戲會保持暫停。"
+
+msgid "Frame generation uses the shaders of Lossless Scaling. Select Lossless.dll from your own copy of Lossless Scaling (found in its installation folder on Windows). The DLL is only read, never executed."
+msgstr "影格生成使用 Lossless Scaling 的著色器。請選擇來自 Windows 版 Lossless Scaling 安裝資料夾中的 Lossless.dll（僅讀取著色器資料，不會執行 DLL）。"
+
+msgid "Frame multiplier"
+msgstr "補幀倍率"
+
+msgid "Freeze"
+msgstr "凍結"
+
+msgid "French"
+msgstr "法語"
+
+msgid "Friend list"
+msgstr "好友列表"
+
+msgid "Full"
+msgstr "完整 (包括記憶體)"
+
+msgid "Full sync at GX2DrawDone()"
+msgstr "完全同步於 GX2DrawDone()"
+
+msgid "Fullscreen menu bar"
+msgstr "全屏選單欄"
+
+msgid "Fullscreen scaling"
+msgstr "全螢幕縮放選項"
+
+msgid "G&oto Dump"
+msgstr "跳轉到轉儲 | G&oto Dump"
+
+msgid "GDB Stub port"
+msgstr "GDB 存根埠"
+
+msgid "GPU"
+msgstr "GPU"
+
+msgid "GPU load and clock speed, if the device exposes them"
+msgstr "GPU 負載與時脈（若裝置支援回報）"
+
+msgid "GPU usage"
+msgstr "GPU 使用率"
+
+msgid "Game"
+msgstr "遊戲"
+
+msgid "Game Paths"
+msgstr "遊戲路徑"
+
+msgid "Game image position on the second screen"
+msgstr "第二螢幕上的遊戲畫面位置"
+
+msgid "Game path"
+msgstr "遊戲路徑"
+
+msgid "Game paths"
+msgstr "遊戲路徑"
+
+msgid "Game saves sync automatically"
+msgstr "遊戲存檔自動同步"
+
+msgid "Game saves sync automatically with the custom folder."
+msgstr "遊戲存檔會自動與自訂資料夾同步。"
+
+msgid "Game settings"
+msgstr "遊戲設定"
+
+msgid "GamePad"
+msgstr "GamePad"
+
+msgid "GamePad View"
+msgstr "GamePad 檢視"
+
+msgid "GamePad image"
+msgstr "GamePad 畫面"
+
+msgid "GamePad image position"
+msgstr "GamePad 畫面位置"
+
+msgid "GamePad on the second screen"
+msgstr "第二螢幕顯示 GamePad"
+
+msgid "GamePad panel"
+msgstr "GamePad 面板"
+
+msgid "GamePad position"
+msgstr "GamePad 顯示位置"
+
+msgid "GamePad position without a second screen"
+msgstr "無第二螢幕時的 GamePad 位置"
+
+msgid "GamePad screen alignment"
+msgstr "GamePad 畫面對齊方式"
+
+msgid "GamePad screen and toolbar"
+msgstr "GamePad 螢幕與工具列"
+
+msgid "GamePad screen crop"
+msgstr "GamePad 畫面裁切"
+
+msgid "GamePad screen only"
+msgstr "僅 GamePad 畫面"
+
+msgid "Gamepad"
+msgstr "GamePad"
+
+msgid "Gamepad channels"
+msgstr "Gamepad 聲道"
+
+msgid "Gamepad volume"
+msgstr "Gamepad 音量"
+
+msgid "Gameplay"
+msgstr "遊戲設定"
+
+msgid "Games can use it in their game settings"
+msgstr "可在各遊戲的個別設定中套用"
+
+msgid "Games folder, controls, frame generation and toolbar, step by step"
+msgstr "依序設定遊戲資料夾、控制器、影格生成與工具列"
+
+msgid "Games in its subfolders are found too"
+msgstr "也會一併掃描子資料夾中的遊戲"
+
+msgid "Games path already added"
+msgstr "遊戲路徑已新增過"
+
+msgid "Games that use it go back to the global settings of the controller"
+msgstr "使用該設定檔的遊戲將改回套用控制器的全域設定"
+
+msgid "Games will be launched with gamepad view toggled as default. The view can be toggled with CTRL + TAB"
+msgstr "將預設以 GamePad 檢視啟動遊戲\n可使用 Ctrl+Tab 切換檢視"
+
+msgid "Gender"
+msgstr "性別"
+
+msgid "General"
+msgstr "通用"
+
+msgid "General settings"
+msgstr "通用設定"
+
+msgid "Generated checksum of game image: {}"
+msgstr "生成了遊戲映像的校驗和：{}"
+
+msgid "Generated checksum of {} game files"
+msgstr "生成了 {} 個遊戲檔案的校驗和"
+
+msgid "Generating checksum of game image: {}"
+msgstr "正在生成遊戲映像的校驗和：{}"
+
+msgid "German"
+msgstr "德語"
+
+msgid "Getting installed title information..."
+msgstr "正在獲取已安裝檔案的資訊..."
+
+msgid "Getting started"
+msgstr "歡迎向導"
+
+msgid "Global"
+msgstr "全域"
+
+msgid "GoTo (CTRL + G)"
+msgstr "轉到 (CTRL + G)"
+
+msgid "GoTo address"
+msgstr "轉到地址"
+
+msgid "Grabbing game files"
+msgstr "抓取遊戲檔案中"
+
+msgid "Graphic"
+msgstr "圖形"
+
+msgid "Graphic pack"
+msgstr "圖形外掛"
+
+msgid "Graphic packs"
+msgstr "圖形外掛"
+
+msgid "Graphic packs cannot be updated while a game is running."
+msgstr "在遊戲執行時無法更新圖形外掛。"
+
+msgid "Graphic packs download"
+msgstr "下載圖形包"
+
+msgid "Graphic packs improve games by offering the possibility to change resolution, tweak FPS or add other visual or gameplay modifications.\nDownload the community graphic packs to get started.\n"
+msgstr "圖形外掛可改善遊戲，如提供更改解析度，調整 FPS 或新增其他視覺及遊戲修改的可能性。\n下載社群圖形外掛以開始使用。\n"
+
+msgid "Graphics"
+msgstr "圖形"
+
+msgid "Graphics API"
+msgstr "圖形 API"
+
+msgid "Graphics Device"
+msgstr "圖形裝置"
+
+msgid "Graphics settings"
+msgstr "圖形設定"
+
+msgid "Has its own controls for this game"
+msgstr "此遊戲使用獨立控制設定"
+
+msgid "Hashing game file: {}/{}"
+msgstr "正在計算遊戲檔案雜湊值：{}/{}"
+
+msgid "Here is how Cemu Plus is set up. Tap a step to change it, or change anything later in Settings."
+msgstr "以下是目前的 Cemu Plus 設定摘要。點選任一步驟即可修改，之後也能隨時在「設定」中調整。"
+
+msgid "Hermite"
+msgstr "埃爾米特"
+
+msgid "Hide the toolbar for this game"
+msgstr "在此遊戲隱藏工具列"
+
+msgid "Hides the toolbar in the black bars of the second screen while the GamePad image is cropped. The quick menu still opens with its hotkey or the back button"
+msgstr "裁切 GamePad 畫面時隱藏第二螢幕黑邊中的工具列。你仍可使用快捷鍵或返回鍵開啟快捷選單"
+
+msgid "Hold to confirm"
+msgstr "長按以確認"
+
+msgid "Home"
+msgstr "首頁"
+
+msgid "Hotkey settings"
+msgstr "快速鍵設定"
+
+msgid "Hotkeys"
+msgstr "快捷鍵"
+
+msgid "Hours: {0} Minutes: {1}"
+msgstr "{0} 小時 {1} 分鐘"
+
+msgid "How far it has to move before the game sees it"
+msgstr "需推動多少距離才會觸發輸入"
+
+msgid "How far it has to move to reach the end"
+msgstr "推動多少距離會達到最大輸入值"
+
+msgid "How fast tilting up and down goes"
+msgstr "上下傾斜靈敏度"
+
+msgid "How fast tilting up and down goes, for every controller"
+msgstr "所有控制器的上下傾斜靈敏度"
+
+msgid "How fast turning left and right goes"
+msgstr "左右轉動靈敏度"
+
+msgid "How fast turning left and right goes, for every controller"
+msgstr "所有控制器的左右轉動靈敏度"
+
+msgid "How long each emulated CPU thread runs before the next one gets its turn"
+msgstr "每個模擬 CPU 執行緒切換前的時間配額"
+
+msgid "How the Wii U processor is emulated for this game"
+msgstr "此遊戲的 Wii U 處理器模擬方式"
+
+msgid "How to get it"
+msgstr "如何取得"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "IP"
+msgstr "IP"
+
+msgid "Icon"
+msgstr "圖示"
+
+msgid "If synchronization is requested by the game, the emulated CPU will wait for the GPU to finish all operations.\nThis is more accurate behavior, but may cause lower performance"
+msgstr "如果遊戲請求同步，則模擬的 CPU 將等待 GPU 完成所有操作。\n這將使模擬更準確，但可能會造成效能降低"
+
+msgid "Import"
+msgstr "匯入"
+
+msgid "Import manual data"
+msgstr "手動匯入資料"
+
+msgid "Import save entry"
+msgstr "匯入存檔條目"
+
+msgid "Import saves from custom root"
+msgstr "從自訂根目錄匯入存檔"
+
+msgid "Importing manual data..."
+msgstr "正在匯入手動資料..."
+
+msgid "Importing saves..."
+msgstr "正在匯入存檔..."
+
+msgid "Imports a zipped save entry"
+msgstr "匯入壓縮的存檔條目"
+
+msgid "In the black bars"
+msgstr "顯示於黑邊中"
+
+msgid "Inactive"
+msgstr "未啟用"
+
+msgid "Infinity Base"
+msgstr "無限基數"
+
+msgid "Infinity Figure Creator"
+msgstr "無限圖形建立器"
+
+msgid "Infinity Manager"
+msgstr "無限管理器"
+
+msgid "Infinity figure"
+msgstr "Infinity 公仔"
+
+msgid "Infinity figure creator"
+msgstr "Infinity 公仔建立器"
+
+msgid "Infinity figures"
+msgstr "Infinity 公仔列表"
+
+msgid "Info"
+msgstr "資訊"
+
+msgid "Information"
+msgstr "資訊"
+
+msgid "Initializing"
+msgstr "初始化"
+
+msgid "Initializing emulation"
+msgstr "正在初始化模擬"
+
+msgid "Input"
+msgstr "輸入"
+
+msgid "Input binding"
+msgstr "按鍵對應"
+
+msgid "Input device"
+msgstr "輸入裝置"
+
+msgid "Input overlay"
+msgstr "虛擬按鍵覆蓋層"
+
+msgid "Input overlay settings"
+msgstr "虛擬按鍵設定"
+
+msgid "Input settings"
+msgstr "輸入設定"
+
+msgid "Input text"
+msgstr "輸入文字"
+
+msgid "Inputs opacity"
+msgstr "按鍵不透明度"
+
+msgid "Insert interpolated frames between the frames rendered by the game. Forces VSync (FIFO) while enabled. Vulkan only, applies to the TV screen. Can also be changed from the in-game menu."
+msgstr "在遊戲畫面之間插入補幀畫面。啟用時會強制開啟垂直同步（FIFO）。僅限 Vulkan 且套用於 TV 畫面，也可於遊戲中選單切換。"
+
+msgid "Install title"
+msgstr "安裝檔案"
+
+msgid "Installed"
+msgstr "安裝完成"
+
+msgid "Installed games"
+msgstr "已安裝遊戲"
+
+msgid "Installed only"
+msgstr "僅已安裝"
+
+msgid "Installing"
+msgstr "安裝中"
+
+msgid "Installing DLC..."
+msgstr "安裝 DLC 中..."
+
+msgid "Installing driver in progress"
+msgstr "正在安裝驅動程式"
+
+msgid "Installing system title..."
+msgstr "安裝系統檔案中..."
+
+msgid "Installing title"
+msgstr "正在安裝標題"
+
+msgid "Installing title..."
+msgstr "安裝檔案中..."
+
+msgid "Installing update..."
+msgstr "正在安裝更新..."
+
+msgid "Interface"
+msgstr "介面"
+
+msgid "Internal storage"
+msgstr "內部儲存空間"
+
+msgid "Invalid TMD"
+msgstr "無效的檔案後設資料 (TMD)"
+
+msgid "Invalid title"
+msgstr "無效的標題"
+
+msgid "Invert motion X axis"
+msgstr "反轉體感 X 軸"
+
+msgid "Invert motion Y axis"
+msgstr "反轉體感 Y 軸"
+
+msgid "IsPasswordCacheEnabled is set to false (The remember password option on your Wii U must be enabled for this account before dumping it)"
+msgstr "IsPasswordCacheEnabled 當前設定為 false (在轉儲此帳號之前， 必須在 Wii U 上為此帳號啟用記住密碼選項)"
+
+msgid "It looks like you're starting Cemu for the first time.\nThis quick setup assistant will help you get the best experience"
+msgstr "看來您是第一次啟動 Cemu。\n本設定嚮導將幫助您獲得最佳體驗"
+
+msgid "It seems that a newer version is already installed, do you still want to install the older version?"
+msgstr "已安裝較新的版本，仍要安裝此舊版本嗎？"
+
+msgid "It seems that the selected title is already installed, do you want to reinstall it?"
+msgstr "此檔案已安裝，仍要覆蓋安裝嗎？"
+
+msgid "It seems that there is already a title installed at the target location but it has a different type.\nCurrently installed: '{}' Installing: '{}'\n\nThis can happen for titles which were installed with very old Cemu versions.\nDo you still want to continue with the installation? It will replace the currently installed title."
+msgstr "似乎在目標位置已有一個不同型別的檔案。\n已安裝的為：“{}”；正在安裝的為：“{}”\n\n如果在非常舊的 Cemu 版本上安裝過此檔案，則可能會引發這種問題。\n您還想繼續安裝程式嗎？這會替換當前已安裝的檔案。"
+
+msgid "Italian"
+msgstr "義大利語"
+
+msgid "Its motion, rumble and sensitivity are set below"
+msgstr "其體感、震動與靈敏度設定如下"
+
+msgid "JSON file doesn't satisfy needed schema"
+msgstr "JSON檔案不滿足所需的格式"
+
+msgid "JSON parse error: {}"
+msgstr "JSON 解析錯誤：{}"
+
+msgid "Japan"
+msgstr "日本"
+
+msgid "Japanese"
+msgstr "日語"
+
+msgid "Keep aspect ratio"
+msgstr "保持縱橫比"
+
+msgid "Keep going"
+msgstr "繼續設定"
+
+msgid "Keep outdated cache file"
+msgstr "保留過期的快取檔案"
+
+msgid "Korea"
+msgstr "韓國"
+
+msgid "Korean"
+msgstr "韓語"
+
+msgid "Kotlin libraries:"
+msgstr "Kotlin 函式庫："
+
+msgid "Language"
+msgstr "語言"
+
+msgid "Last manual sync"
+msgstr "上次手動同步時間"
+
+msgid "Last played"
+msgstr "上次遊玩時間"
+
+msgid "Last played: {0}"
+msgstr "上次遊玩：{0}"
+
+msgid "Last save sync"
+msgstr "上次存檔同步時間"
+
+msgid "Latency"
+msgstr "延遲"
+
+msgid "Launch with gamepad view"
+msgstr "以 GamePad 檢視啟動"
+
+msgid "Layout"
+msgstr "版面配置"
+
+msgid "Leave setup"
+msgstr "離開精靈"
+
+msgid "Leave the setup?"
+msgstr "確定要離開設定精靈嗎？"
+
+msgid "Left"
+msgstr "左"
+
+msgid "Left Axis"
+msgstr "左搖桿"
+
+msgid "Left and right"
+msgstr "左右兩側"
+
+msgid "Left joystick"
+msgstr "左搖桿"
+
+msgid "Left stick"
+msgstr "左搖桿"
+
+msgid "Left stick click"
+msgstr "按下左搖桿"
+
+msgid "Less"
+msgstr "較少"
+
+msgid "Let's get a few things ready so you can jump straight into your games. It takes about a minute and every step can be skipped."
+msgstr "讓我們先完成幾個基本設定，只需約一分鐘即可開始遊玩，每個步驟都能隨時略過。"
+
+msgid "Let's start"
+msgstr "開始設定"
+
+msgid "Lite"
+msgstr "基本"
+
+msgid "Live info and quick buttons in the black bars"
+msgstr "在黑邊顯示即時資訊與快捷按鈕"
+
+msgid "Load"
+msgstr "載入"
+
+msgid "Load a profile"
+msgstr "載入設定檔"
+
+msgid "Load a profile ({0})"
+msgstr "載入設定檔（{0}）"
+
+msgid "Load libraries from the cafeLibs directory"
+msgstr "從 cafeLibs 目錄載入函式庫"
+
+msgid "Load shared libraries"
+msgstr "載入共享庫"
+
+msgid "Loaded the profile {0}"
+msgstr "已載入設定檔「{0}」"
+
+msgid "Location"
+msgstr "位置"
+
+msgid "Locations"
+msgstr "位置列表"
+
+msgid "Log file doesn't exist"
+msgstr "記錄檔不存在"
+
+msgid "Logging in.."
+msgstr "登入中..."
+
+msgid "Logging window"
+msgstr "記錄檔記錄視窗"
+
+msgid "Login failed. Outdated or incomplete online files?"
+msgstr "登陸失敗了。請檢查是否超時，或者線上檔案是否完整？"
+
+msgid "Look again"
+msgstr "重新檢查"
+
+msgid "Look at your second screen: it shows what it gets in game. Swap the screens if it should be the other way around."
+msgstr "請查看第二螢幕上顯示的實際畫面；若上下螢幕顛倒，可點選「交換螢幕」。"
+
+msgid "Lossless Scaling"
+msgstr "Lossless Scaling"
+
+msgid "Lossless Scaling is a Windows app sold on Steam. On the PC where you own it, right click it in Steam and choose Manage > Browse local files."
+msgstr "Lossless Scaling 是 Steam 上的 Windows 應用程式。請在已購買該軟體的電腦上，對 Steam 中的 Lossless Scaling 點右鍵 >「管理」>「瀏覽本機檔案」。"
+
+msgid "Lossless.dll installed successfully"
+msgstr "Lossless.dll 安裝成功"
+
+msgid "Lossless.dll is added"
+msgstr "已匯入 Lossless.dll"
+
+msgid "Lossless.dll is missing or invalid"
+msgstr "Lossless.dll 遺失或無效"
+
+msgid "Lossless.dll is not added yet"
+msgstr "尚未匯入 Lossless.dll"
+
+msgid "Lossless.dll removed"
+msgstr "已移除 Lossless.dll"
+
+msgid "Low battery"
+msgstr "低電量"
+
+msgid "MLC"
+msgstr "MLC"
+
+msgid "MLC Path"
+msgstr "MLC 路徑"
+
+msgid "Makes the \"show screen\" button toggle between the TV and gamepad screens"
+msgstr "讓「顯示螢幕」按鈕改為在 TV 與 GamePad 畫面之間切換"
+
+msgid "Male"
+msgstr "男"
+
+msgid "Manage list"
+msgstr "管理列表"
+
+msgid "Manual data exported."
+msgstr "手動資料已成功匯出。"
+
+msgid "Manual data imported. Restart Cemu before launching games."
+msgstr "手動資料已成功匯入。在啟動遊戲前請先重新啟動 Cemu。"
+
+msgid "Manual data sync"
+msgstr "手動資料同步"
+
+msgid "Many"
+msgstr "多數"
+
+msgid "Map all buttons automatically"
+msgstr "自動對應所有按鍵"
+
+msgid "Map your buttons"
+msgstr "設定按鍵對應"
+
+msgid "Match emulated display (Experimental)"
+msgstr "匹配模擬的螢幕 (實驗性)"
+
+msgid "Memory Dump"
+msgstr "記憶體轉儲"
+
+msgid "Memory Searcher"
+msgstr "記憶體搜尋器"
+
+msgid "Memory breakpoint"
+msgstr "記憶體斷點"
+
+msgid "Microphone (Experimental)"
+msgstr "麥克風（實驗性）"
+
+msgid "Migrate data back to default app-specific storage. Restart Cemu after migration."
+msgstr "將資料遷移回預設應用程式專屬儲存空間。遷移後請重啟 Cemu。"
+
+msgid "Migration verification failed."
+msgstr "遷移驗證失敗。"
+
+msgid "Mii name"
+msgstr "Mii 名稱"
+
+msgid "Min api"
+msgstr "最低 API"
+
+msgid "Minimized toolbar position"
+msgstr "最小化工具列位置"
+
+msgid "Minus"
+msgstr "減號 (-)"
+
+msgid "Minutes: {0}"
+msgstr "{0} 分鐘"
+
+msgid "Missing certificate and key files:"
+msgstr "缺少憑證與金鑰檔案："
+
+msgid "Mode"
+msgstr "模式"
+
+msgid "Module"
+msgstr "模組"
+
+msgid "Module&list"
+msgstr "模組列表(&L)"
+
+msgid "Modules"
+msgstr "模組"
+
+msgid "Mono"
+msgstr "單聲道"
+
+msgid "More"
+msgstr "更多"
+
+msgid "Motion"
+msgstr "體感"
+
+msgid "Motion estimation resolution"
+msgstr "動態估算解析度"
+
+msgid "Motion sensitivity X axis"
+msgstr "體感 X 軸靈敏度"
+
+msgid "Motion sensitivity Y axis"
+msgstr "體感 Y 軸靈敏度"
+
+msgid "MotionPlus"
+msgstr "體感增強器 (MotionPlus)"
+
+msgid "Move"
+msgstr "移動"
+
+msgid "Move here"
+msgstr "移至此處"
+
+msgid "Multi-core recompiler"
+msgstr "多核重編譯器"
+
+msgid "Multiple issues with your game files have been found!\nDo you want to export them to a file?"
+msgstr "發現您的遊戲檔案存在多個問題！\n您想將它們匯出到檔案中嗎?"
+
+msgid "NUS"
+msgstr "NUS"
+
+msgid "Name"
+msgstr "名稱"
+
+msgid "Nearest Neighbor"
+msgstr "近鄰取樣"
+
+msgid "Nearest neighbor"
+msgstr "最近鄰採樣"
+
+msgid "Network Service"
+msgstr "網路服務"
+
+msgid "Network service"
+msgstr "網路服務"
+
+msgid "Never"
+msgstr "從未"
+
+msgid "Never played"
+msgstr "從未遊玩"
+
+msgid "Next"
+msgstr "下一步"
+
+msgid "Next page"
+msgstr "下一頁"
+
+msgid "Nintendo"
+msgstr "Nintendo"
+
+msgid "No"
+msgstr "否"
+
+msgid "No account selected"
+msgstr "沒有選擇帳號"
+
+msgid "No available figures"
+msgstr "沒有可用的公仔"
+
+msgid "No controller found"
+msgstr "找不到控制器"
+
+msgid "No controllers available"
+msgstr "沒有可用的控制器"
+
+msgid "No controllers connected, connect one and refresh"
+msgstr "尚未連接控制器，請連接後重新整理"
+
+msgid "No emulated USB device is enabled"
+msgstr "未啟用任何模擬 USB 裝置"
+
+msgid "No games folder yet"
+msgstr "尚未設定遊戲資料夾"
+
+msgid "No games found.\nAdd the folder with your games in Settings, General settings, Add game path"
+msgstr "找不到任何遊戲。\n請在「設定 > 一般設定 > 新增遊戲路徑」加入遊戲資料夾"
+
+msgid "No persistent id entered!"
+msgstr "未輸入 Persistent ID！"
+
+msgid "No profiles yet"
+msgstr "尚無設定檔"
+
+msgid "No second screen detected. Shows the Wii U GamePad on a second screen, like the bottom screen of the AYN Thor, when one is connected"
+msgstr "未偵測到第二螢幕。連接第二螢幕時（例如 AYN Thor 下螢幕），可將 Wii U GamePad 顯示於該螢幕"
+
+msgid "No second screen is connected right now. The TV and GamePad images share this screen"
+msgstr "目前未連接第二螢幕，TV 與 GamePad 畫面將共用此螢幕"
+
+msgid "No update available!"
+msgstr "沒有可用更新！"
+
+msgid "No updates available."
+msgstr "沒有可用更新。"
+
+msgid "None"
+msgstr "無"
+
+msgid "Not a valid NFC NTAG215 file"
+msgstr "不是有效的 NFC NTAG215 檔案"
+
+msgid "Not enough space"
+msgstr "儲存空間不足"
+
+msgid "Not enough space available.\nRequired: {0} MB\nAvailable: {1} MB"
+msgstr "可用空間不足。\n所需空間：{0} MB\n可用空間：{1} MB"
+
+msgid "Not installed"
+msgstr "未安裝"
+
+msgid "Not installed (Partially downloaded)"
+msgstr "未安裝 (部分已下載)"
+
+msgid "Not now"
+msgstr "稍後再說"
+
+msgid "Not set"
+msgstr "未設定"
+
+msgid "Not set up"
+msgstr "尚未設定"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "Nunchuck"
+msgstr "雙節棍 (Nunchuck)"
+
+msgid "OK"
+msgstr "好"
+
+msgid "OTP and SEEPROM present but no certificate files were found"
+msgstr "已找到 OTP 與 SEEPROM，但未找到任何憑證檔案"
+
+msgid "OTP.bin or SEEPROM.bin is missing"
+msgstr "缺少 OTP.bin 或 SEEPROM.bin"
+
+msgid "Off"
+msgstr "關閉"
+
+msgid "Off for every game until you turn it on here. Turn off to see the whole GamePad image again without losing the crop. The in-game menu has the same switch"
+msgstr "預設對所有遊戲關閉，直到在此開啟。關閉即可恢復完整 GamePad 畫面且不會遺失裁切設定；遊戲中選單也有相同開關"
+
+msgid "Offline"
+msgstr "離線"
+
+msgid "On"
+msgstr "開"
+
+msgid "On-screen controls"
+msgstr "螢幕虛擬按鍵"
+
+msgid "One screen"
+msgstr "單螢幕"
+
+msgid "Online Status"
+msgstr "線上模式"
+
+msgid "Online functionality disabled for this account"
+msgstr "此帳號的線上功能已禁用"
+
+msgid "Online play is not set up. Follow the guide below to get started"
+msgstr "未設定線上遊戲。請按照以下指南開始遊戲"
+
+msgid "Online play requirements"
+msgstr "線上遊戲要求"
+
+msgid "Online play tutorial"
+msgstr "線上遊戲教學"
+
+msgid "Online settings"
+msgstr "線上設定"
+
+msgid "Online status"
+msgstr "線上狀態"
+
+msgid "Only do this after restarting Cemu and confirming the new data location works."
+msgstr "請僅在重啟 Cemu 並確認新資料路徑可正常運作後，再執行此操作。"
+
+msgid "Only do this when emulation is closed. Cemu will migrate current local data back to default app storage."
+msgstr "請僅在模擬關閉時執行此操作。Cemu 會將目前的本機資料遷移回預設應用程式空間。"
+
+msgid "Only used while the GamePad is on the second screen. Turn on Use second screen in Settings, Screen layout."
+msgstr "僅在 GamePad 顯示於第二螢幕時生效。請先在「設定 > 螢幕版面」開啟「使用第二螢幕」。"
+
+msgid "Open Cemu folder"
+msgstr "開啟 Cemu 資料夾"
+
+msgid "Open Infinity Figure dump"
+msgstr "開啟無限圖形轉儲"
+
+msgid "Open Skylander dump"
+msgstr "開啟 Skylander 轉儲"
+
+msgid "Open checksum entry"
+msgstr "開啟 “校驗和” 條目"
+
+msgid "Open directory"
+msgstr "開啟所在目錄"
+
+msgid "Open file to launch"
+msgstr "開啟要啟動的檔案"
+
+msgid "Open file to load"
+msgstr "開啟要載入的檔案"
+
+msgid "Open separate pad screen"
+msgstr "開啟單獨的 Pad 螢幕"
+
+msgid "Open the directory of the save entry"
+msgstr "開啟存檔條目所在的目錄"
+
+msgid "Operation failed"
+msgstr "操作失敗"
+
+msgid "Options"
+msgstr "選項"
+
+msgid "Or use a saved profile"
+msgstr "或使用已儲存的設定檔"
+
+msgid "Original authors: {0}"
+msgstr "原始作者：{0}"
+
+msgid "Outdated shader cache"
+msgstr "過時的著色器快取"
+
+msgid "Over gameplay"
+msgstr "覆蓋於遊戲畫面上"
+
+msgid "Overlay"
+msgstr "遊戲內覆蓋"
+
+msgid "Overlay controller"
+msgstr "虛擬控制器"
+
+msgid "Overlay settings"
+msgstr "虛擬按鍵設定"
+
+msgid "PPC Debugger"
+msgstr "PPC 偵錯程式"
+
+msgid "PPC threads"
+msgstr "PPC 執行緒"
+
+msgid "Package version"
+msgstr "套件版本"
+
+msgid "Packet delay"
+msgstr "資料包延遲"
+
+msgid "Parsing title content..."
+msgstr "正在解析標題內容..."
+
+msgid "Path"
+msgstr "路徑"
+
+msgid "Pause"
+msgstr "暫停"
+
+msgid "Pause button"
+msgstr "暫停按鈕"
+
+msgid "Paused"
+msgstr "已暫停"
+
+msgid "Performance info and touch buttons around the game"
+msgstr "遊戲畫面周圍的效能資訊與觸控按鈕"
+
+msgid "Permanently delete the save entry"
+msgstr "永久刪除存檔條目"
+
+msgid "PersistentId"
+msgstr "Persistent ID"
+
+msgid "Pick a controller to set what it emulates, its buttons, motion, rumble and profiles"
+msgstr "選擇控制器以設定模擬類型、按鍵、體感、震動與設定檔"
+
+msgid "Pick a date"
+msgstr "選擇日期"
+
+msgid "Pick a game"
+msgstr "選擇遊戲"
+
+msgid "Pick the folder with your Wii U games"
+msgstr "選擇存放 Wii U 遊戲的資料夾"
+
+msgid "Pick up and place"
+msgstr "拿起並放置"
+
+msgid "Pick what the toolbar shows. These only add items to the toolbar, they do not turn the features themselves on or off."
+msgstr "選擇工具列要顯示的項目。這些只控制顯示與否，不會直接開啟或關閉功能。"
+
+msgid "Pick what this controller emulates to set it up"
+msgstr "選擇此控制器要模擬的裝置類型以進行設定"
+
+msgid "Placement"
+msgstr "擺放位置"
+
+msgid "Play Set/Power Disc"
+msgstr "遊戲套裝 / 能力光碟"
+
+msgid "Player One"
+msgstr "玩家 一"
+
+msgid "Player One Ability One"
+msgstr "玩家 一 能力一"
+
+msgid "Player One Ability Two"
+msgstr "玩家 一 能力二"
+
+msgid "Player Two"
+msgstr "玩家 二"
+
+msgid "Player Two Ability One"
+msgstr "玩家 二 能力一"
+
+msgid "Player Two Ability Two"
+msgstr "玩家 二 能力二"
+
+msgid "Playing with a second screen? Screen layout has an easier setup for the toolbar in its black bars."
+msgstr "使用雙螢幕遊玩嗎？在「螢幕版面」中能更輕鬆設定黑邊工具列。"
+
+msgid "Please be aware that online mode lets you connect to OFFICIAL servers and therefore there is a risk of getting banned.\nOnly proceed if you are willing to risk losing online access with your Wii U and/or NNID."
+msgstr "請注意：線上模式將使您連線到官方伺服器，可能會導致封禁。\n如果您願意承擔失去 Wii U 與 NNID 的線上訪問許可權的風險，請繼續操作。"
+
+msgid "Plus"
+msgstr "加號 (+)"
+
+msgid "Port"
+msgstr "埠"
+
+msgid "Portugese"
+msgstr "葡萄牙語"
+
+msgid "Portuguese"
+msgstr "葡萄牙語"
+
+msgid "Position"
+msgstr "位置"
+
+msgid "Power Disc Three"
+msgstr "能力光碟 三"
+
+msgid "Power Disc Two"
+msgstr "能力光碟 二"
+
+msgid "Press a button"
+msgstr "按下任意按鈕"
+
+msgid "Press a key combination"
+msgstr "按下組合鍵"
+
+msgid "Pressing the screenshot key (F12) will save a screenshot directly to the screenshots folder"
+msgstr "按下螢幕截圖鍵 (F12)，將螢幕截圖直接儲存到 screenshots 資料夾中"
+
+msgid "Pretendo"
+msgstr "Pretendo"
+
+msgid "Prevents the system from activating the screen saver or going to sleep while running a game."
+msgstr "防止系統在執行遊戲時啟用螢幕保護程式或進入睡眠狀態。"
+
+msgid "Preview of this screen"
+msgstr "此螢幕預覽"
+
+msgid "Preview of your second screen"
+msgstr "第二螢幕預覽"
+
+msgid "Preview of your second screen, it is also shown on {0}"
+msgstr "第二螢幕預覽（同時也會顯示在 {0}）"
+
+msgid "Previous"
+msgstr "上一步"
+
+msgid "Previous data location deleted."
+msgstr "先前的資料路徑已成功刪除。"
+
+msgid "Previous page"
+msgstr "上一頁"
+
+msgid "PrincipalId missing"
+msgstr "缺少 PrincipalId"
+
+msgid "Pro Controller"
+msgstr "Pro 控制器"
+
+msgid "Processing..."
+msgstr "處理中..."
+
+msgid "Profile"
+msgstr "設定檔案"
+
+msgid "Profile name"
+msgstr "設定檔名稱"
+
+msgid "Profiles"
+msgstr "設定檔"
+
+msgid "Progress"
+msgstr "進度"
+
+msgid "Queued"
+msgstr "已加入佇列"
+
+msgid "Quick menu"
+msgstr "快捷選單"
+
+msgid "Quick menu button"
+msgstr "快捷選單按鈕"
+
+msgid "Quit"
+msgstr "結束"
+
+msgid "RAM"
+msgstr "記憶體"
+
+msgid "RAM usage"
+msgstr "記憶體使用"
+
+msgid "Range"
+msgstr "範圍"
+
+msgid "Reading game image: {0}/{1} kB"
+msgstr "正在讀取遊戲映象：{0}/{1} kB"
+
+msgid "Reading game image: {}"
+msgstr "正在讀取遊戲映像：{}"
+
+msgid "Readouts shown in the toolbar while you play."
+msgstr "遊玩時顯示於工具列的即時監控數值。"
+
+msgid "Ready and turned on"
+msgstr "已就緒並開啟"
+
+msgid "Ready, turn it on from the toolbar"
+msgstr "已就緒，可從工具列開啟"
+
+msgid "Receive untested updates"
+msgstr "接收未經測試的更新"
+
+msgid "Recommended"
+msgstr "建議"
+
+msgid "Recommended off for this game"
+msgstr "建議此遊戲關閉"
+
+msgid "Refresh"
+msgstr "重新整理"
+
+msgid "Refresh game list"
+msgstr "重新整理遊戲列表"
+
+msgid "Refreshing titles"
+msgstr "正在重新整理標題"
+
+msgid "Region"
+msgstr "地區"
+
+msgid "Registers"
+msgstr "暫存器"
+
+msgid "Reload edited shaders"
+msgstr "重新載入編輯過的著色器"
+
+msgid "Remember main window position"
+msgstr "記憶主視窗的位置"
+
+msgid "Remember pad window position"
+msgstr "記憶 Pad 視窗的位置"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "Remove Lossless.dll"
+msgstr "移除 Lossless.dll"
+
+msgid "Remove shader caches"
+msgstr "清除著色器快取"
+
+msgid "Remove the shader caches for {0}?"
+msgstr "要清除 {0} 的著色器快取嗎？"
+
+msgid "Removes the currently selected game path from the game list"
+msgstr "從遊戲列表中刪除當前選擇的遊戲路徑"
+
+msgid "Replace Lossless.dll"
+msgstr "取代 Lossless.dll"
+
+msgid "Replace TV with PAD"
+msgstr "以 GamePad 替換 TV"
+
+msgid "Replace the TV image with the GamePad"
+msgstr "以 GamePad 畫面取代 TV 畫面"
+
+msgid "Replaces the profile with this name"
+msgstr "覆蓋此名稱的設定檔"
+
+msgid "Replaces the settings of this controller with the profile"
+msgstr "以該設定檔覆蓋此控制器的設定"
+
+msgid "Requires Wii U GamePad"
+msgstr "需要 Wii U GamePad"
+
+msgid "Reset"
+msgstr "重設"
+
+msgid "Reset &order"
+msgstr "重置 排序(&O)"
+
+msgid "Reset &width"
+msgstr "重置 寬度(&W)"
+
+msgid "Reset input overlay"
+msgstr "重設虛擬按鍵覆蓋層"
+
+msgid "Reset on-screen controls"
+msgstr "重設螢幕虛擬按鍵"
+
+msgid "Resize"
+msgstr "調整大小"
+
+msgid "Restart"
+msgstr "重新啟動"
+
+msgid "Restart Cemu before deleting the previous data location."
+msgstr "在刪除先前的資料路徑前請先重新啟動 Cemu。"
+
+msgid "Restart Cemu to activate the configured storage location."
+msgstr "請重新啟動 Cemu 以套用新設定的儲存路徑。"
+
+msgid "Restart Cemu to finish changing the storage location."
+msgstr "請重新啟動 Cemu 以完成變更儲存路徑。"
+
+msgid "Restart of Cemu required for changes to take effect"
+msgstr "重啟 Cemu 才能使改動生效"
+
+msgid "Restores the last known pad window position and size when opening it"
+msgstr "在啟動 Cemu 時恢復上次的 Pad 視窗尺寸和位置"
+
+msgid "Restores the last known window position and size when starting Cemu"
+msgstr "在啟動 Cemu 時恢復上次的視窗位置"
+
+msgid "Results"
+msgstr "結果"
+
+msgid "Results ({0})"
+msgstr "結果 ({0})"
+
+msgid "Resume"
+msgstr "繼續"
+
+msgid "Retrieving update information..."
+msgstr "檢索更新資訊中..."
+
+msgid "Right"
+msgstr "右"
+
+msgid "Right Axis"
+msgstr "右搖桿"
+
+msgid "Right joystick"
+msgstr "右搖桿"
+
+msgid "Right stick"
+msgstr "右搖桿"
+
+msgid "Right stick click"
+msgstr "按下右搖桿"
+
+msgid "Rotate external screen left"
+msgstr "外部螢幕向左旋轉 90 度"
+
+msgid "Rotate second screen left"
+msgstr "將第二螢幕向左旋轉 90°"
+
+msgid "Rotation"
+msgstr "轉角"
+
+msgid "Rumble"
+msgstr "震動"
+
+msgid "Rumble of {0}"
+msgstr "{0} 的震動設定"
+
+msgid "Run (F5)"
+msgstr "執行 (F5)"
+
+msgid "Russian"
+msgstr "俄語"
+
+msgid "Save"
+msgstr "儲存"
+
+msgid "Save Wii U game archive file"
+msgstr "儲存 Wii U 遊戲檔案檔案"
+
+msgid "Save as profile"
+msgstr "另存為設定檔"
+
+msgid "Save entry (*.zip)"
+msgstr "存檔條目 (*.zip)"
+
+msgid "Save folder"
+msgstr "儲存資料夾"
+
+msgid "Save screenshot"
+msgstr "儲存截圖"
+
+msgid "Save sync"
+msgstr "存檔同步"
+
+msgid "Save sync failed. Cemu is using the local mirror."
+msgstr "存檔同步失敗。Cemu 目前使用本機鏡像。"
+
+msgid "Save this controller under a name to load it again later, or to use it for a single game in its game settings"
+msgstr "將此控制器設定存成名稱，方便日後載入或在個別遊戲設定中套用"
+
+msgid "Save transfer"
+msgstr "存檔轉移"
+
+msgid "Saved for this game"
+msgstr "已為此遊戲儲存"
+
+msgid "Saved the profile {0}"
+msgstr "已儲存設定檔「{0}」"
+
+msgid "Saves imported from custom root."
+msgstr "已從自訂根目錄成功匯入存檔。"
+
+msgid "Saves synced."
+msgstr "存檔已成功同步。"
+
+msgid "Scale"
+msgstr "比例"
+
+msgid "Screen layout"
+msgstr "螢幕版面"
+
+msgid "Screen layout has an easier setup for putting the toolbar in the black bars."
+msgstr "在「螢幕版面」中可更方便地將工具列放進黑邊區域。"
+
+msgid "Screens"
+msgstr "螢幕"
+
+msgid "Search"
+msgstr "搜尋"
+
+msgid "Search games"
+msgstr "搜尋遊戲"
+
+msgid "Search graphic packs"
+msgstr "搜尋圖形包"
+
+msgid "Search titles"
+msgstr "搜尋標題"
+
+msgid "Searching for controllers..."
+msgstr "搜尋控制器中..."
+
+msgid "Searching for titles..."
+msgstr "搜尋檔案中..."
+
+msgid "Second screen (AYN Thor shape)"
+msgstr "第二螢幕（AYN Thor 比例）"
+
+msgid "Second screen detected"
+msgstr "已偵測到第二螢幕"
+
+msgid "Second screen detected ({0}x{1}). Shows the Wii U GamePad on it, set it up in Screen layout"
+msgstr "偵測到第二螢幕（{0}x{1}），可於該螢幕顯示 Wii U GamePad，請在「螢幕版面」中設定"
+
+msgid "Second screen, {0}x{1}"
+msgstr "第二螢幕（{0}x{1}）"
+
+msgid "Second screens are usually not the same shape as the GamePad."
+msgstr "第二螢幕的長寬比通常與 GamePad 不同。"
+
+msgid "Select"
+msgstr "選取"
+
+msgid "Select Lossless.dll"
+msgstr "選擇 Lossless.dll"
+
+msgid "Select MLC directory"
+msgstr "選擇 MLC 目錄"
+
+msgid "Select a controller"
+msgstr "選擇控制器"
+
+msgid "Select a custom mlc path\nThe mlc path is used to store Wii U related files like save games, game updates and dlc data"
+msgstr "選擇自定義的 MLC 路徑\nMLC 路徑用於儲存與 Wii U 相關的檔案，例如儲存存檔、更新檔和 DLC 資料"
+
+msgid "Select a custom path"
+msgstr "選擇自定義路徑"
+
+msgid "Select a directory"
+msgstr "選擇一個目錄"
+
+msgid "Select a directory containing games."
+msgstr "選擇包含遊戲的目錄。"
+
+msgid "Select a figure"
+msgstr "選擇公仔"
+
+msgid "Select a file"
+msgstr "選擇一個檔案"
+
+msgid "Select a file to export the errors"
+msgstr "選擇要匯出錯誤的檔案"
+
+msgid "Select a folder"
+msgstr "選擇一個資料夾"
+
+msgid "Select a mlc directory"
+msgstr "選擇 MLC 目錄"
+
+msgid "Select a target file to export the save entry"
+msgstr "選擇要匯出存檔的目標檔案"
+
+msgid "Select a zipped save file"
+msgstr "選擇一個已經壓縮的存檔檔案"
+
+msgid "Select an account and press Connect"
+msgstr "選擇一個帳號，然後按 \"連線\""
+
+msgid "Select folder of title to install"
+msgstr "選擇欲安裝 檔案 的資料夾"
+
+msgid "Select one of the available audio back ends"
+msgstr "選擇可用的音訊後端"
+
+msgid "Select one of the available graphic back ends"
+msgstr "選擇可用的圖形後端"
+
+msgid "Select the active audio output device for Wii U GamePad"
+msgstr "為 Wii U GamePad 選擇活動的音訊輸出裝置"
+
+msgid "Select the active audio output device for Wii U TV"
+msgstr "為 Wii U TV 選擇活動的音訊輸出裝置"
+
+msgid "Select the folder that stores your update, DLC or base game files"
+msgstr "選擇儲存 更新檔、DLC 或 遊戲本體 檔案的資料夾"
+
+msgid "Select the used graphic device"
+msgstr "選擇使用的圖形裝置"
+
+msgid "Select title to install"
+msgstr "選擇要安裝的檔案"
+
+msgid "Select your Lossless.dll and configure frame generation"
+msgstr "選擇 Lossless.dll 並設定影格生成"
+
+msgid "Selected account is a valid online account"
+msgstr "所選帳號為有效的線上帳號"
+
+msgid "Selected account is not linked to a NNID or PNID"
+msgstr "所選帳號未連結 NNID 或 PNID"
+
+msgid "Selected custom root is not available."
+msgstr "所選的自訂根目錄無法存取。"
+
+msgid "Selected custom root must allow read and write access."
+msgstr "所選的自訂根目錄必須具備讀取與寫入權限。"
+
+msgid "Selected folder is not empty and does not look like a Cemu data root."
+msgstr "所選資料夾不是空的，且看起來不像是 Cemu 資料根目錄。"
+
+msgid "Set comment for breakpoint at address %08x"
+msgstr "在地址 %08x 處為斷點設定註釋"
+
+msgid "Set the CPU emulation mode"
+msgstr "設定CPU模擬模式"
+
+msgid "Set up Controller {0}"
+msgstr "設定控制器 {0}"
+
+msgid "Set up all inputs"
+msgstr "設定全部輸入"
+
+msgid "Set up frame generation first"
+msgstr "請先設定影格生成"
+
+msgid "Set up later"
+msgstr "稍後設定"
+
+msgid "Set up now"
+msgstr "立即設定"
+
+msgid "Sets the scale of the notification text"
+msgstr "設定通知的文字大小"
+
+msgid "Sets the scale of the overlay text"
+msgstr "設定遊戲內覆蓋的文字大小"
+
+msgid "Sets the text color of notifications"
+msgstr "設定通知的文字顏色"
+
+msgid "Sets the text color of the overlay"
+msgstr "設定遊戲內覆蓋的文字顏色"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Settings button"
+msgstr "設定按鈕"
+
+msgid "Settings, controller profiles, and keys sync only when you tap import or export"
+msgstr "設定、控制器設定檔與金鑰僅在點選匯入或匯出時同步"
+
+msgid "Setup all inputs"
+msgstr "設定所有按鍵"
+
+msgid "Setup wizard"
+msgstr "設定精靈"
+
+msgid "Shader caches removed"
+msgstr "著色器快取已清除"
+
+msgid "Shader compilation in the panel"
+msgstr "在面板顯示著色器編譯"
+
+msgid "Shader compilation progress"
+msgstr "著色器編譯進度"
+
+msgid "Shader compiler"
+msgstr "著色器編譯器"
+
+msgid "Shader multiplication accuracy"
+msgstr "著色器乘法精度"
+
+msgid "Shaders"
+msgstr "著色器"
+
+msgid "Share log file"
+msgstr "分享記錄檔"
+
+msgid "Show &dlc"
+msgstr "顯示 DLC(&D)"
+
+msgid "Show &game time"
+msgstr "顯示 遊戲時長(&G)"
+
+msgid "Show &last played"
+msgstr "顯示 上次遊玩時間(&L)"
+
+msgid "Show &name"
+msgstr "顯示 名稱(&N)"
+
+msgid "Show &region"
+msgstr "顯示 地區(&R)"
+
+msgid "Show &version"
+msgstr "顯示 版本(&V)"
+
+msgid "Show Cemu Plus where your Wii U games are and they will appear in your library."
+msgstr "指定 Wii U 遊戲資料夾後，遊戲就會出現在遊戲庫中。"
+
+msgid "Show Emulated USB Devices dialog"
+msgstr "顯示模擬 USB 裝置對話框"
+
+msgid "Show PAD"
+msgstr "顯示 GamePad"
+
+msgid "Show as grid"
+msgstr "以網格顯示"
+
+msgid "Show as list"
+msgstr "以列表顯示"
+
+msgid "Show available titles"
+msgstr "顯示可用的檔案"
+
+msgid "Show available updates"
+msgstr "顯示可用的更新檔"
+
+msgid "Show input overlay"
+msgstr "顯示虛擬按鍵覆蓋層"
+
+msgid "Show installed"
+msgstr "顯示已安裝的檔案"
+
+msgid "Show on"
+msgstr "顯示於"
+
+msgid "Show on-screen controls"
+msgstr "顯示螢幕虛擬按鍵"
+
+msgid "Show online status"
+msgstr "顯示線上狀態"
+
+msgid "Show only active"
+msgstr "僅顯示活動"
+
+msgid "Show the GamePad on this screen"
+msgstr "在此螢幕顯示 GamePad"
+
+msgid "Show the GamePad on this screen too"
+msgstr "同時在此螢幕顯示 GamePad"
+
+msgid "Show the GamePad screen too"
+msgstr "同時顯示 GamePad 畫面"
+
+msgid "Show views"
+msgstr "顯示檢視"
+
+msgid "Shows a notification after shaders have been compiled"
+msgstr "著色器編譯完成後顯示通知"
+
+msgid "Shows a notification when a low controller battery has been detected"
+msgstr "當檢測到控制器電量不足時進行提醒"
+
+msgid "Shows friend list related data if online"
+msgstr "線上時顯示好友列表相關資料"
+
+msgid "Shows the GamePad screen on {0}, like holding a real GamePad"
+msgstr "在 {0} 上顯示 GamePad 畫面，如同拿著實體 GamePad 遊玩"
+
+msgid "Shows the Wii U GamePad on the second screen of devices like the AYN Thor"
+msgstr "在 AYN Thor 等裝置的第二螢幕顯示 Wii U GamePad"
+
+msgid "Shows the shader compilation progress in the toolbar instead of as a notification"
+msgstr "在工具列中顯示著色器編譯進度，而非以通知顯示"
+
+msgid "Shows the shader compilation progress inside the panel instead of as a notification"
+msgstr "在面板中顯示著色器編譯進度，而非以通知顯示"
+
+msgid "Single-core interpreter"
+msgstr "單核直譯器"
+
+msgid "Single-core recompiler"
+msgstr "單核重編譯器"
+
+msgid "Size"
+msgstr "大小"
+
+msgid "Skip"
+msgstr "略過"
+
+msgid "Skylander"
+msgstr "Skylander"
+
+msgid "Skylander Figure Creator"
+msgstr "Skylander 人偶創作者"
+
+msgid "Skylander figure"
+msgstr "Skylander 公仔"
+
+msgid "Skylander figure creator"
+msgstr "Skylander 公仔建立器"
+
+msgid "Skylanders Manager"
+msgstr "Skylanders 管理器"
+
+msgid "Skylanders Portal"
+msgstr "Skylanders 門戶"
+
+msgid "Skylanders figures"
+msgstr "Skylanders 公仔列表"
+
+msgid "Smoother motion with Lossless Scaling"
+msgstr "透過 Lossless Scaling 讓畫面更流暢"
+
+msgid "Smoother motion with the frame generation of Lossless Scaling, using a copy you own."
+msgstr "使用你擁有的 Lossless Scaling 影格生成技術，帶來更流暢的動態畫面。"
+
+msgid "Snapdragon GSR"
+msgstr "Snapdragon GSR"
+
+msgid "Snapdragon GSR EdgeDir"
+msgstr "Snapdragon GSR EdgeDir"
+
+msgid "Source"
+msgstr "匯入源"
+
+msgid "Spanish"
+msgstr "西班牙語"
+
+msgid "Special thanks:"
+msgstr "特別感謝："
+
+msgid "Splits the screen between the TV image and the GamePad image, for games that use both"
+msgstr "針對同時使用雙畫面的遊戲，將螢幕分割顯示 TV 與 GamePad 畫面"
+
+msgid "Splits this screen between the TV and GamePad images, for games that use both"
+msgstr "針對同時使用雙畫面的遊戲，將此螢幕分割顯示 TV 與 GamePad 畫面"
+
+msgid "Start"
+msgstr "開始"
+
+msgid "Start games with fullscreen"
+msgstr "全屏開始遊戲"
+
+msgid "Start playing"
+msgstr "開始遊玩"
+
+msgid "Starting..."
+msgstr "正在啟動..."
+
+msgid "Status"
+msgstr "狀態"
+
+msgid "Status: {0}"
+msgstr "狀態：{0}"
+
+msgid "Step Into (F11)"
+msgstr "單步執行 (F11)"
+
+msgid "Step Over (F10)"
+msgstr "單步執行 (跳過過程) (F10)"
+
+msgid "Step {0} of {1}"
+msgstr "步驟 {0} / {1}"
+
+msgid "Stereo"
+msgstr "立體聲"
+
+msgid "Stick and trigger sensitivity"
+msgstr "搖桿與扳機靈敏度"
+
+msgid "Stopping..."
+msgstr "停止中..."
+
+msgid "Storage after restart"
+msgstr "重啟後的儲存路徑"
+
+msgid "Stored Entries"
+msgstr "已儲存條目"
+
+msgid "Stretch"
+msgstr "拉伸"
+
+msgid "Style"
+msgstr "樣式"
+
+msgid "Style: &Icons"
+msgstr "顯示方式：普通圖示(&I)"
+
+msgid "Style: &List"
+msgstr "顯示方式：列表(&L)"
+
+msgid "Style: &Small Icons"
+msgstr "顯示方式：小圖示(&S)"
+
+msgid "Success"
+msgstr "成功"
+
+msgid "Surround"
+msgstr "環繞聲"
+
+msgid "Suspend"
+msgstr "掛起"
+
+msgid "Swap screens"
+msgstr "交換螢幕畫面"
+
+msgid "Swap screens is on, so the GamePad image is on the main screen and is not cropped. The crop is used while the GamePad is on the second screen."
+msgstr "目前「交換螢幕」已開啟，GamePad 畫面位於主螢幕且不進行裁切；當 GamePad 回到第二螢幕時才會套用裁切。"
+
+msgid "Swap screens puts the GamePad image on the main screen, the crop below is used once it is back on the second screen"
+msgstr "「交換螢幕」會將 GamePad 移至主螢幕，當它回到第二螢幕時會套用下方的裁切設定"
+
+msgid "Switching to default app storage..."
+msgstr "正在切換回預設應用程式儲存空間..."
+
+msgid "Symbols"
+msgstr "符號"
+
+msgid "Sync saves now"
+msgstr "立即同步存檔"
+
+msgid "Syncing saves..."
+msgstr "正在同步存檔..."
+
+msgid "System"
+msgstr "系統"
+
+msgid "System data title"
+msgstr "系統資料檔案"
+
+msgid "System default"
+msgstr "跟隨系統"
+
+msgid "System driver"
+msgstr "系統預設驅動程式"
+
+msgid "System title"
+msgstr "系統檔案"
+
+msgid "TMD download failed"
+msgstr "檔案後設資料 (TMD) 的下載失敗了"
+
+msgid "TV"
+msgstr "TV 端"
+
+msgid "TV channels"
+msgstr "TV 聲道"
+
+msgid "TV screen only"
+msgstr "僅 TV 畫面"
+
+msgid "TV volume"
+msgstr "TV 音量"
+
+msgid "Taiwan"
+msgstr "中國臺灣"
+
+msgid "Taiwanese"
+msgstr "繁體中文"
+
+msgid "Tap Select Lossless.dll below and pick the file. It is only read for its shaders, never run."
+msgstr "點選下方的「選擇 Lossless.dll」並選取檔案。系統只會讀取其中的著色器，不會執行它。"
+
+msgid "Tap a game in your library once to see its settings here. Tap it again to start it."
+msgstr "在遊戲庫點一下遊戲即可在此檢視設定，再點一次即可啟動遊戲。"
+
+msgid "Tap an input to bind it, long press it to clear it"
+msgstr "點一下輸入項目進行綁定，長按即可清除"
+
+msgid "Tap to use this controller"
+msgstr "點選以使用此控制器"
+
+msgid "Target"
+msgstr "目標帳號"
+
+msgid "Target frame rate"
+msgstr "目標幀率"
+
+msgid "Target root has no parent"
+msgstr "目標根目錄缺少上層目錄"
+
+msgid "Temperature"
+msgstr "溫度"
+
+msgid "Test if the controller is connected"
+msgstr "測試控制器是否連線"
+
+msgid "Text Color"
+msgstr "文字顏色"
+
+msgid "Texture cache"
+msgstr "紋理快取"
+
+msgid "Thanks to our Patreon supporters:"
+msgstr "感謝我們的 Patreon 支援者："
+
+msgid "That file did not work: {0}"
+msgstr "無法使用該檔案：{0}"
+
+msgid "That folder is already added"
+msgstr "該資料夾已經新增過了"
+
+msgid "The (parent) folder of the title you selected is missing at least one of the required subfolders (\"code\", \"content\" and \"meta\")\nMake sure that the files are complete."
+msgstr "您所選擇檔案的（父）資料夾至少缺失一個必須被包含的子資料夾（包括 “code”，“content” 和 “meta”）\n請確保檔案的完整性。"
+
+msgid "The DLL does not contain the frame generation shaders"
+msgstr "此 DLL 不包含影格生成著色器"
+
+msgid "The GamePad image"
+msgstr "GamePad 畫面"
+
+msgid "The GamePad image fills {0}% of the second screen, {1}% without cropping."
+msgstr "GamePad 畫面填滿第二螢幕的 {0}%（未裁切時為 {1}%）。"
+
+msgid "The GamePad on this screen and the TV image on the second screen. For devices where the screens are found the other way around"
+msgstr "此螢幕顯示 GamePad，第二螢幕顯示 TV 畫面（適用於雙螢幕順序相反的裝置）"
+
+msgid "The GamePad on this screen and the TV image on {0}. For devices where the screens are found the other way around"
+msgstr "此螢幕顯示 GamePad，{0} 顯示 TV 畫面（適用於雙螢幕順序相反的裝置）"
+
+msgid "The GamePad screen"
+msgstr "GamePad 螢幕"
+
+msgid "The GamePad screen is the usual place, next to the touch screen. Pick the TV screen to keep the GamePad image clear."
+msgstr "通常會放在 GamePad 螢幕（觸控區旁）；若想保持 GamePad 畫面乾淨，可改選 TV 螢幕。"
+
+msgid "The TV image"
+msgstr "TV 畫面"
+
+msgid "The TV screen"
+msgstr "TV 螢幕"
+
+msgid "The VRAM usage of Cemu in MB"
+msgstr "Cemu 的視訊記憶體使用量 (MB)"
+
+msgid "The Wii U GamePad is 16:9 (1.78:1), so about {0}% of the screen is left as black bars on the sides. The toolbar goes into one of them."
+msgstr "Wii U GamePad 為 16:9（1.78:1），螢幕兩側會保留約 {0}% 的黑邊空間，工具列可擺放在其中一側。"
+
+msgid "The Wii U GamePad is 16:9 (1.78:1), so the game image cannot fill it and about {0}% of the screen is left as black bars above and below. Choose where the image goes:"
+msgstr "Wii U GamePad 為 16:9（1.78:1），無法完全填滿此螢幕，上下會留有約 {0}% 的黑邊空間。請選擇畫面對齊位置："
+
+msgid "The Wii U GamePad on your second screen and the toolbar in its black bars"
+msgstr "在第二螢幕顯示 Wii U GamePad，並於黑邊擺放工具列"
+
+msgid "The black bars of this layout are too thin for the toolbar, so it floats over the game. Tap the – key in its top right corner to minimize it into a small frame rate bubble, and tap the bubble to bring it back."
+msgstr "此版面的黑邊太窄無法容納工具列，因此將懸浮於遊戲畫面上方。點選右上角的「–」可將其最小化為幀率氣泡，點擊氣泡即可還原。"
+
+msgid "The buttons will be mapped from this controller"
+msgstr "將從此控制器對應按鍵"
+
+msgid "The controller is already added!"
+msgstr "控制器已新增！"
+
+msgid "The currently installed graphics driver does not support the Vulkan extension necessary for asynchronous shader compilation. Asynchronous compilation cannot be used.\n \nRequired extension: VK_EXT_pipeline_creation_cache_control\n\nInstalling the latest graphics driver may solve this error."
+msgstr "當前安裝的圖形驅動程式不支援非同步著色器編譯所需的 Vulkan 擴充套件。 因此不能使用非同步編譯。\n \n必需的副檔名為：VK_EXT_pipeline_creation_cache_control\n\n安裝最新的圖形驅動程式可能會解決此錯誤。"
+
+msgid "The file could not be read"
+msgstr "無法讀取該檔案"
+
+msgid "The file is not a Windows DLL"
+msgstr "此檔案並非 Windows DLL"
+
+msgid "The file you are comparing with is for a different title."
+msgstr "您所比較的檔案是為其他檔案所建立的。"
+
+msgid "The folder you have selected cannot be found on your system."
+msgstr "無法在您的系統中找到您選擇的資料夾。"
+
+msgid "The following content will be converted to a compressed Wii U archive file (.wua)"
+msgstr "以下內容將被轉換為壓縮的 Wii U 封裝檔 (.wua)"
+
+msgid "The following content will be converted to a compressed Wii U archive file (.wua):"
+msgstr "以下內容將被轉換為一個壓縮的 Wii U 檔案檔案 (.wua):"
+
+msgid "The following files are damaged:"
+msgstr "以下檔案已損壞："
+
+msgid "The following files are missing:"
+msgstr "以下檔案已丟失："
+
+msgid "The following prefixes are supported:\n{0}\n{1}\n{2}\n{3}\n{4}"
+msgstr "支援以下篩選字首：\n{0}\n{1}\n{2}\n{3}\n{4}"
+
+msgid "The frame generation buttons ask you to add Lossless.dll first."
+msgstr "使用影格生成按鈕前請先匯入 Lossless.dll。"
+
+msgid "The frame generation shaders could not be loaded"
+msgstr "無法載入影格生成著色器"
+
+msgid "The game path is scanned by Cemu to locate your games. We recommend creating a dedicated directory in which\nyou place all your Wii U games. (example: C:\\wiiu\\games\\)\n\nYou can also set additional paths in the general settings of Cemu."
+msgstr "Cemu 會掃描您設定的遊戲路徑以找到您的遊戲。\n我們建議建立一個專用目錄來放置您所有 Wii U 遊戲。 (例如：C:\\wiiu\\games\\ )\n\n您也可以在 Cemu 的常規設定中設定其他路徑。"
+
+msgid "The game runs as its base version v{0}, without the update. Applies the next time the game starts"
+msgstr "遊戲將以基礎版本 v{0} 執行（不套用更新檔），於下次啟動遊戲時生效"
+
+msgid "The game runs with its installed update. Applies the next time the game starts"
+msgstr "遊戲將套用已安裝的更新檔執行，於下次啟動遊戲時生效"
+
+msgid "The given account id is not valid!\nIt must be a hex number bigger or equal than {:08x}"
+msgstr "指定的帳號 ID 無效！\n它必須為大於或等於 {:08x} 的十六進位制數字"
+
+msgid "The graphics driver this game runs with"
+msgstr "此遊戲使用的圖形驅動程式"
+
+msgid "The mii name is the profile name"
+msgstr "Mii 名稱亦是設定檔名稱"
+
+msgid "The mlc directory contains your save games and installed game update/dlc data"
+msgstr "MLC 目錄包含您的存檔、已安裝 更新檔 和 DLC 資料"
+
+msgid "The mlc path is the root folder of the emulated Wii U internal flash storage. It contains all your saves, installed updates and DLCs.\nIt is strongly recommend that you create a dedicated folder for it (example: C:\\wiiu\\mlc\\) \nIf left empty, the mlc folder will be created inside the Cemu folder."
+msgstr "MLC 路徑是用來模擬 Wii U 內部快閃記憶體空間的根資料夾。 它包含您所有的存檔，已安裝的更新檔和 DLC。\n強烈建議您為其建立一個專用資料夾 (例如：C:\\wiiu\\mlc\\)\n如果保留為空，則將在 Cemu 資料夾內建立 MLC 資料夾。"
+
+msgid "The number of draw calls per frame. Average over last 5 seconds"
+msgstr "每幀的渲染呼叫次數。顯示最近 5 秒的平均值"
+
+msgid "The number of frames per second. Average over last 5 seconds"
+msgstr "每秒幀數。顯示最近 5 秒的平均值"
+
+msgid "The persistent id is the internal folder name used for your saves"
+msgstr "Persistent ID 是用於存檔的內部資料夾名稱"
+
+msgid "The persistent id is the internal folder name used for your saves. Only change this if you are importing saves from a Wii U with a specific id"
+msgstr "Persistent ID 是用於儲存存檔的內部資料夾名稱。 如果需要從具有特定 ID 的 Wii U 入存檔，請更改此設定"
+
+msgid "The persistent id must be greater than {0}!"
+msgstr "Persistent ID 必須大於 {0}！"
+
+msgid "The persistent id must be greater than {:x}!"
+msgstr "Persistent ID 必須大於 {:x}！"
+
+msgid "The persistent id {0} is already in use by account {1}!"
+msgstr "Persistent ID {0} 已被帳號 {1} 使用！"
+
+msgid "The persistent id {:x} is already in use by account {}!"
+msgstr "Persistent ID {:x} 已經被帳號 {} 使用！"
+
+msgid "The position and crop below are used while the GamePad is on the second screen"
+msgstr "下方的對齊位置與裁切設定會在 GamePad 顯示於第二螢幕時生效"
+
+msgid "The profile could not be loaded"
+msgstr "無法載入設定檔"
+
+msgid "The profile could not be saved"
+msgstr "無法儲存設定檔"
+
+msgid "The running game uses the profile {0} for this controller, changes are saved to that profile"
+msgstr "目前執行中的遊戲對此控制器套用設定檔「{0}」，變更將儲存至該設定檔"
+
+msgid "The slider beside the previews crops the top and bottom."
+msgstr "預覽旁的滑桿可裁切上下邊緣。"
+
+msgid "The target frame rate adjusts the multiplier automatically and backs off when frame generation slows the game down. Pick the refresh rate of your display, or use a fixed multiplier. A lower motion estimation resolution is the cheapest way to save GPU time."
+msgstr "目標幀率會自動調整補幀倍率，並在補幀拖慢遊戲時自動降回。請選擇螢幕更新率，或改用固定倍率。降低動態估算解析度是最省 GPU 效能的做法。"
+
+msgid "The toolbar fits in the black bars of this layout. If it doesn't fit, like with a game image that fills the screen, it floats over the game and its – key minimizes it into a small frame rate bubble."
+msgstr "工具列會自動嵌入此版面的黑邊中；若畫面填滿螢幕導致空間不足，則會改為懸浮顯示，點選「–」鍵可最小化為幀率氣泡。"
+
+msgid "The touch buttons drawn over the game"
+msgstr "繪製在遊戲畫面上方的虛擬觸控按鍵"
+
+msgid "The verification data doesn't include a WUD hash!"
+msgstr "此驗證資料不包括 WUD 雜湊值!"
+
+msgid "Theme"
+msgstr "主題外觀"
+
+msgid "There is no previous data location to delete."
+msgstr "沒有先前的資料路徑可供刪除。"
+
+msgid "There's a new update available.\nDo you want to update?"
+msgstr "有可用更新。\n是否升級？"
+
+msgid "There's already a file at the target directory:\n{}"
+msgstr "目標目錄中已有檔案：\n{}"
+
+msgid "There's already a save game available for the target account, do you want to overwrite it?\nThis will delete the existing save files for the account and replace them."
+msgstr "目標帳號已經有一個可用的遊戲存檔，您要覆蓋它嗎？\n這將刪除該帳號現有的存檔檔案並替換它們。"
+
+msgid "These controls are only for {0}. The global ones in Settings, Input settings stay as they are"
+msgstr "這些控制設定僅套用於「{0}」，「設定 > 輸入設定」中的全域設定將維持不變"
+
+msgid "This account is not linked with an NNID"
+msgstr "此帳號沒有連結到 NNID"
+
+msgid "This controller can not rumble"
+msgstr "此控制器不支援震動"
+
+msgid "This device has no motion sensors"
+msgstr "此裝置沒有體感感測器"
+
+msgid "This game entry seems to be either an update or the base game was merged with update data\nBroken game dumps cause various problems during emulation and may even stop working at all in future Cemu versions\nPlease make sure the base game is intact and install updates only with the File->Install Update/DLC option"
+msgstr "該遊戲條目似乎是更新檔，或是與更新檔資料合併的遊戲本體\n損壞的遊戲轉儲在模擬執行期間會產生各種問題，甚至可能在未來的Cemu版本中根本無法工作\n請確保遊戲本體完好無損，並僅透過 “檔案” 選單 -> “安裝檔案、升級檔或 DLC” 選項來安裝更新"
+
+msgid "This graphic pack has no description"
+msgstr "該圖形外掛無介紹"
+
+msgid "This name can not be used"
+msgstr "無法使用此名稱"
+
+msgid "This option requires Win8.1+"
+msgstr "該選項需要 Win8.1 及以上系統"
+
+msgid "This screen"
+msgstr "此螢幕"
+
+msgid "This screen is {0}x{1}, a {2}:1 shape. The Wii U image is 16:9 (1.78:1), so about {3}% of it is left as black bars. The toolbar can use that space."
+msgstr "此螢幕為 {0}x{1}（{2}:1），Wii U 畫面為 16:9（1.78:1），因此會留下約 {3}% 的黑邊空間可供工具列使用。"
+
+msgid "This screen shows the GamePad image while you play"
+msgstr "遊玩時在此螢幕顯示 GamePad 畫面"
+
+msgid "This screen shows the TV image while you play"
+msgstr "遊玩時在此螢幕顯示 TV 畫面"
+
+msgid "This update removed or renamed the following graphic packs:"
+msgstr "此更新刪除或重新命名了以下圖形外掛："
+
+msgid "This updates local settings, controller profiles, and keys from the custom folder. Saves, games, updates, graphic packs, logs, account data, and shader cache are not replaced by this action."
+msgstr "此操作會從自訂資料夾更新本機設定、控制器設定檔與金鑰。存檔、遊戲、更新檔、圖形包、記錄檔、帳號資料與著色器快取將不受影響。"
+
+msgid "Thread quantum"
+msgstr "執行緒量子長度為"
+
+msgid "Tilting up and down"
+msgstr "上下傾斜"
+
+msgid "Tilting up and down goes the other way, for every controller"
+msgstr "反轉所有控制器的上下傾斜方向"
+
+msgid "Title ID"
+msgstr "檔案 ID"
+
+msgid "Title Manager"
+msgstr "標題管理器"
+
+msgid "Title checksum of {:08x}-{:08x}"
+msgstr "{:08x}-{:08x} 的 “檔案校驗和”"
+
+msgid "Title installation has been canceled!"
+msgstr "已取消檔案安裝！"
+
+msgid "Title installed!"
+msgstr "檔案已安裝！"
+
+msgid "Title manager"
+msgstr "標題管理器"
+
+msgid "Title name"
+msgstr "標題名稱"
+
+msgid "To use motion input, the controller type must be set to Wii U GamePad"
+msgstr "若要使用體感控制，控制器類型必須設為 Wii U GamePad"
+
+msgid "Toggle Breakpoint (F9)"
+msgstr "切換斷點 (F9)"
+
+msgid "Toggle menu"
+msgstr "切換選單"
+
+msgid "Toggle screen"
+msgstr "切換螢幕"
+
+msgid "Toolbar"
+msgstr "工具列"
+
+msgid "Toolbar contents"
+msgstr "工具列內容"
+
+msgid "Toolbar goes around"
+msgstr "工具列顯示模式"
+
+msgid "Toolbar goes on"
+msgstr "工具列顯示位置"
+
+msgid "Toolbar in the black bars"
+msgstr "黑邊工具列"
+
+msgid "Toolbar settings"
+msgstr "工具列設定"
+
+msgid "Toolbar style"
+msgstr "工具列樣式"
+
+msgid "Top"
+msgstr "頂部"
+
+msgid "Top and bottom"
+msgstr "上下兩側"
+
+msgid "Top center"
+msgstr "頂部居中"
+
+msgid "Top left"
+msgstr "左上角"
+
+msgid "Top or Bottom keep the free space in one big bar, which gives the toolbar the most room."
+msgstr "「頂部」或「底部」會保留一整塊連續空間，提供工具列最大的顯示範圍。"
+
+msgid "Top right"
+msgstr "右上角"
+
+msgid "Total cpu usage in percent for each core"
+msgstr "CPU 各核心分別的使用率 (%)"
+
+msgid "Touch buttons added to the toolbar. Turning one on here only places the button in the toolbar, you tap it during the game to use it."
+msgstr "加進工具列的觸控按鈕。在此開啟只會將按鈕放進工具列，遊玩時點擊按鈕才會觸發。"
+
+msgid "Touch controls"
+msgstr "觸控控制"
+
+msgid "Touch screen, sensors and vibration of this device"
+msgstr "此裝置的觸控螢幕、感測器與震動"
+
+msgid "Transfer"
+msgstr "轉移"
+
+msgid "Transfers the save entry to another persistent account id"
+msgstr "將存檔條目轉移到另一個 Persistent 帳號 ID 中"
+
+msgid "Trigger"
+msgstr "肩鍵"
+
+msgid "Trigger an input to bind it to {0}"
+msgstr "按下按鍵以對應至 {0}"
+
+msgid "Triggers"
+msgstr "扳機鍵"
+
+msgid "Triple buffering"
+msgstr "三重緩衝"
+
+msgid "Turn on frame generation"
+msgstr "開啟影格生成"
+
+msgid "Turn the black bars around the game into a toolbar with live info and quick buttons."
+msgstr "將遊戲畫面周圍的黑邊轉為具備即時資訊與快捷按鈕的工具列。"
+
+msgid "Turn the update off if the game doesn't start."
+msgstr "若遊戲無法啟動，請嘗試關閉更新檔。"
+
+msgid "Turn this on if the GamePad image shows up sideways on the second screen"
+msgstr "若 GamePad 畫面在第二螢幕上橫向側翻，請開啟此選項"
+
+msgid "Turning left and right"
+msgstr "左右轉動"
+
+msgid "Turning left and right goes the other way, for every controller"
+msgstr "反轉所有控制器的左右轉動方向"
+
+msgid "Type"
+msgstr "型別"
+
+msgid "Types"
+msgstr "類型"
+
+msgid "USA"
+msgstr "美國"
+
+msgid "Unable to configure custom root."
+msgstr "無法設定自訂根目錄。"
+
+msgid "Unable to create file"
+msgstr "無法建立檔案"
+
+msgid "Unable to delete previous data location."
+msgstr "無法刪除先前的資料路徑。"
+
+msgid "Unable to export manual data."
+msgstr "無法匯出手動資料。"
+
+msgid "Unable to find the /meta/meta.xml file inside the selected folder."
+msgstr "無法在選定的資料夾中找到 /meta/meta.xml 檔案。"
+
+msgid "Unable to import manual data."
+msgstr "無法匯入手動資料。"
+
+msgid "Unable to import saves."
+msgstr "無法匯入存檔。"
+
+msgid "Unable to keep SAF permission for the selected custom root."
+msgstr "無法保留所選自訂根目錄的 SAF 存取權限。"
+
+msgid "Unable to launch game\nPath:\n"
+msgstr "無法載入遊戲路徑：\n"
+
+msgid "Unable to launch game\nPath: {0}"
+msgstr "無法啟動遊戲\n路徑：{0}"
+
+msgid "Unable to launch game because the base files were not found."
+msgstr "由於缺失本體檔案，無法啟動遊戲。"
+
+msgid "Unable to launch title.\nMake sure the configured game paths are still valid and refresh the game list.\n\nPath which failed to load:\n"
+msgstr "無法啟動檔案。\n請確保您設定的遊戲路徑仍然有效，並重新整理遊戲列表。\n\n無法載入的路徑為：\n"
+
+msgid "Unable to mount title.\nMake sure the configured game paths are still valid and refresh the game list.\n\nFile which failed to load:\n"
+msgstr "無法載入檔案。\n請確保您設定的遊戲路徑仍然有效，並重新整理遊戲列表。\n\n無法載入的檔案為：\n"
+
+msgid "Unable to sync save changes to the custom root."
+msgstr "無法將存檔變更同步至自訂根目錄。"
+
+msgid "Unable to sync saves to the custom root."
+msgstr "無法將存檔同步至自訂根目錄。"
+
+msgid "Unable to sync saves. Check SAF access."
+msgstr "無法同步存檔，請確認 SAF 存取權限。"
+
+msgid "Unable to use default app storage."
+msgstr "無法切換為預設應用程式儲存空間。"
+
+msgid "Unknown error"
+msgstr "未知錯誤"
+
+msgid "Unknown error occured"
+msgstr "發生未知錯誤"
+
+msgid "Unsupported by this GPU driver (requires Vulkan memory model, float16 and null descriptors)"
+msgstr "目前的 GPU 驅動程式不支援（需支援 Vulkan memory model、float16 與 null descriptors）"
+
+msgid "Unsynced save changes"
+msgstr "未同步的存檔變更"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "Update available"
+msgstr "更新可用"
+
+msgid "Update available!"
+msgstr "更新可用！"
+
+msgid "Update error"
+msgstr "更新錯誤"
+
+msgid "Update installation has been canceled!"
+msgstr "已取消更新檔安裝！"
+
+msgid "Update notification"
+msgstr "更新提醒"
+
+msgid "Update: Not installed"
+msgstr "更新檔：未安裝"
+
+msgid "Update: {}"
+msgstr "更新檔：{}"
+
+msgid "Updated graphic packs are available. Do you want to download and install them?"
+msgstr "有圖形外掛更新可用，是否下載並更新？"
+
+msgid "Updating game list..."
+msgstr "更新遊戲列表中..."
+
+msgid "Updating ticket cache"
+msgstr "更新票證 (Tickets) 快取中"
+
+msgid "Upscale filter"
+msgstr "放大過濾器"
+
+msgid "Upscaling filters are used when the game resolution is smaller than the window size"
+msgstr "當遊戲解析度小於視窗大小時，將使用放大過濾器"
+
+msgid "Use default"
+msgstr "使用預設"
+
+msgid "Use default app storage"
+msgstr "使用預設應用程式儲存空間"
+
+msgid "Use global controls"
+msgstr "使用全域控制設定"
+
+msgid "Use motion"
+msgstr "使用體感"
+
+msgid "Use permanent storage"
+msgstr "使用固定的儲存位置"
+
+msgid "Use second screen"
+msgstr "使用第二螢幕"
+
+msgid "Use update v{0}"
+msgstr "使用更新檔 v{0}"
+
+msgid "Used by Controller {0}, turn on to use them with this controller"
+msgstr "目前由控制器 {0} 使用中，開啟即可改由本控制器使用"
+
+msgid "Used by this controller, turn them on for another controller to move them"
+msgstr "目前由本控制器使用中，若要在其他控制器使用請到該控制器開啟"
+
+msgid "Used libraries and utilities:"
+msgstr "使用的庫和實用程式："
+
+msgid "Used libraries:"
+msgstr "使用的函式庫："
+
+msgid "Uses the empty space around the game for a toolbar with performance info and touch buttons. When the bars are too thin it floats over the game, and can be minimized"
+msgstr "利用遊戲畫面周圍的空白黑邊放置效能資訊與觸控按鈕；空間不足時會懸浮於畫面上方，並可最小化"
+
+msgid "Uses the motion sensors of this device, same as Enable motion in the quick menu"
+msgstr "使用此裝置的體感感測器（與快捷選單中的「啟用體感」相同）"
+
+msgid "Uses the motion sensors of {0}"
+msgstr "使用 {0} 的體感感測器"
+
+msgid "Uses the saved profile {0}"
+msgstr "套用已儲存的設定檔「{0}」"
+
+msgid "Uses your global controls from Settings, Input settings"
+msgstr "使用「設定 > 輸入設定」中的全域控制設定"
+
+msgid "Using default app storage."
+msgstr "使用預設應用程式專屬儲存空間。"
+
+msgid "VRAM usage"
+msgstr "視訊記憶體使用"
+
+msgid "VSync"
+msgstr "垂直同步"
+
+msgid "Value"
+msgstr "值"
+
+msgid "Variant"
+msgstr "款式"
+
+msgid "Vendor"
+msgstr "廠商"
+
+msgid "Verifies the checksum online"
+msgstr "線上驗證校驗和"
+
+msgid "Verifies the checksum with a local JSON file you can select"
+msgstr "用您選擇的本地 JSON 檔案驗證校驗和"
+
+msgid "Verify online"
+msgstr "線上驗證"
+
+msgid "Verify with local file"
+msgstr "同本地檔案進行驗證"
+
+msgid "Verifying"
+msgstr "驗證中"
+
+msgid "Verifying integrity of game files..."
+msgstr "正在驗證遊戲檔案的完整性..."
+
+msgid "Version"
+msgstr "版本"
+
+msgid "Version: {0}"
+msgstr "版本：{0}"
+
+msgid "Vibrate"
+msgstr "震動"
+
+msgid "Vibration of this device"
+msgstr "此裝置的震動功能"
+
+msgid "Visible Inputs"
+msgstr "顯示按鍵"
+
+msgid "Volume"
+msgstr "音量"
+
+msgid "WUA"
+msgstr "WUA"
+
+msgid "WUD"
+msgstr "WUD"
+
+msgid "WUHB"
+msgstr "WUHB"
+
+msgid "Warning"
+msgstr "警告"
+
+msgid "Warning: Disabling the accurate barriers option will lead to flickering graphics but may improve performance. It is highly recommended to leave it turned on."
+msgstr "警告：禁用 精確同步屏障 選項將導致圖形閃爍，但可能提高效能。強烈建議保持開啟狀態。"
+
+msgid "Welcome to Cemu Plus"
+msgstr "歡迎使用 Cemu Plus"
+
+msgid "When it floats over the game"
+msgstr "當懸浮於遊戲畫面上方時"
+
+msgid "When the bars are too thin for it, it floats over the game and can be minimized"
+msgstr "當黑邊太窄時改為懸浮於畫面上方，且可最小化"
+
+msgid "When the black bars are too thin for it, the toolbar floats over the game. Tap the – key in its top right corner to minimize it into a small frame rate bubble in the corner chosen above, and tap the bubble to bring it back."
+msgstr "當黑邊太窄無法容納時，工具列會懸浮於遊戲上方。點擊右上角「–」可最小化為指定角落的幀率氣泡，點擊氣泡即可恢復。"
+
+msgid "Where the TV and GamePad images go and the toolbar in the black bars"
+msgstr "設定 TV 與 GamePad 畫面配置及黑邊工具列"
+
+msgid "Where the minimized toolbar goes"
+msgstr "最小化工具列的停靠角落"
+
+msgid "While the crop is on"
+msgstr "開啟裁切時"
+
+msgid "White, like the Wii U Basic"
+msgstr "白色（如同 Wii U 基本版）"
+
+msgid "Why?"
+msgstr "為什麼？"
+
+msgid "Wii U Classic Controller"
+msgstr "Wii U 傳統控制器"
+
+msgid "Wii U GamePad"
+msgstr "Wii U GamePad"
+
+msgid "Wii U GamePad on the second screen"
+msgstr "於第二螢幕顯示 Wii U GamePad"
+
+msgid "Wii U GamePad or Pro Controller, buttons mapped for you"
+msgstr "Wii U GamePad 或 Pro 控制器，已為你自動對應按鍵"
+
+msgid "Wii U Pro Controller"
+msgstr "Wii U Pro 控制器"
+
+msgid "Wii U archive (*.wua)"
+msgstr "Wii U 存檔 (*.wua)"
+
+msgid "Wii U executable (*.rpx, *.elf)"
+msgstr "Wii U 可執行檔案 (*.rpx, *.elf)"
+
+msgid "Wii U image (*.wud, *.wux, *.iso, *.wad)"
+msgstr "Wii U 映象檔案 (*.wud, *.wux, *.iso, *.wad)"
+
+msgid "Wiimote"
+msgstr "Wii 遙控器"
+
+msgid "With the TV and GamePad images sharing this {0}x{1} screen, both are 16:9 and get smaller, which leaves wide black bars around them. The toolbar can use that space."
+msgstr "TV 與 GamePad 畫面共用此 {0}x{1} 螢幕時，兩者皆為 16:9 且會縮小，周圍會留出較寬的黑邊可供工具列使用。"
+
+msgid "Works with every game, including the ones that use the touch screen"
+msgstr "相容於所有遊戲，包含需要使用觸控螢幕的作品"
+
+msgid "Works with every game. Its touch screen goes on your second screen"
+msgstr "相容於所有遊戲，觸控螢幕將顯示於你的第二螢幕"
+
+msgid "Write stack trace to log"
+msgstr "將堆疊跟蹤寫入記錄檔"
+
+msgid "Wrong region: {}"
+msgstr "錯誤的地區: {}"
+
+msgid "Wrong version: {}"
+msgstr "錯誤的版本: {}"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "You are trying to import a savegame for a different title than your currently selected one: {:016x} vs {:016x}\nAre you sure that you want to continue?"
+msgstr "您正在嘗試為與您已經選擇的不同的檔案匯入遊戲存檔：{:016x} 與 {:016x}\n您確定要繼續嗎？"
+
+msgid "You can also switch it on and off with the toolbar button while playing"
+msgstr "你也可以在遊玩時透過工具列按鈕隨時切換開關"
+
+msgid "You can change single buttons later in Settings > Input settings > Controller 1."
+msgstr "你之後仍可在「設定 > 輸入設定 > 控制器 1」修改單一按鍵。"
+
+msgid "You can configure a custom path for the emulated internal Wii U storage (MLC).\nThis is where Cemu stores saves, accounts and other Wii U system files."
+msgstr "您可以為模擬的內部 Wii U 儲存（MLC）設定自定義路徑。\n這是 Cemu 儲存儲存、帳號和其他 Wii U 系統檔案的地方。"
+
+msgid "You can configure one controller for each player.\nWe advise you to always use GamePad as emulated input for the first player, since many games expect the GamePad to be present.\nIt is also required for touch functionality.\nThe default global hotkeys are:\nCTRL - show pad screen\nCTRL + TAB - toggle pad screen\nALT + ENTER - toggle fullscreen\nESC - leave fullscreen\n\nIf you're having trouble configuring your controller, make sure to have it in idle state and press calibrate.\nAlso don't set the axis deadzone too low."
+msgstr "您可以為每個玩家設定一個控制器。\n我們建議您始終將 GamePad 用作第一位玩家的模擬輸入，因為許多遊戲都需要 GamePad 存在。\n觸控功能同樣需要 GamePad。\n預設的全域性熱鍵是：\nCTRL - 顯示鍵盤螢幕\nCTRL + TAB - 切換 Pad 螢幕\nALT + ENTER - 切換全屏\nESC - 關閉全屏\n\n如果在設定控制器時遇到問題，請確保使其處於非操作狀態，然後按校準。\n注意：不要將遙感的死區設定得太小。"
+
+msgid "You have to restart the game in order to apply the new settings."
+msgstr "重啟遊戲以應用新設定。"
+
+msgid "You may need to set them up again."
+msgstr "您可能需要再次設定它們。"
+
+msgid "You're all set!"
+msgstr "設定完成！"
+
+msgid "You've played"
+msgstr "遊戲時長"
+
+msgid "Your account is a valid online account"
+msgstr "您的帳號是有效的線上帳號"
+
+msgid "Your entered value is not valid for the selected datatype."
+msgstr "輸入的值對所選資料型別無效。"
+
+msgid "Your game files are valid"
+msgstr "您的遊戲檔案有效"
+
+msgid "Your game image is invalid!\n\nYour hash:\n{}\n\nExpected hash:\n{}"
+msgstr "您的遊戲映像無效！\n\n您的雜湊值：\n{}\n\n預期的雜湊值：\n{}"
+
+msgid "Your games"
+msgstr "你的遊戲"
+
+msgid "Your mlc01 folder seems to be missing.\n\nThis is where Cemu stores save files, game updates and other Wii U files.\n\nThe expected path is:\n{}\n\nDo you want to create the folder at the expected path?"
+msgstr "無法找到 mlc01 資料夾\n\n該資料夾被用以儲存遊戲存檔、更新檔和其他Wii U檔案\n\n預期路徑為：\n{}\n\n是否要在預期路徑處建立資料夾？"
+
+msgid "Your second screen is {0}x{1}, a {2}:1 shape."
+msgstr "你的第二螢幕為 {0}x{1}（{2}:1）。"
+
+msgid "Zoom in, show bigger icons"
+msgstr "放大顯示較大圖示"
+
+msgid "Zoom out, show more games"
+msgstr "縮小顯示更多遊戲"
+
+msgid "base"
+msgstr "本體"
+
+msgid "blow mic"
+msgstr "麥克風"
+
+msgid "can't delete profile"
+msgstr "無法刪除設定檔"
+
+msgid "click"
+msgstr "點選"
+
+msgid "controller set by gameprofile. changes won't be saved permanently!"
+msgstr "此控制器由遊戲設定檔設定。變動將不會永久儲存！"
+
+msgid "couldn't load profile"
+msgstr "無法載入設定檔"
+
+msgid "couldn't save profile"
+msgstr "無法儲存設定檔"
+
+msgid "cycles"
+msgstr "個週期"
+
+msgid "dlc"
+msgstr "DLC / 附加內容"
+
+msgid "down"
+msgstr "下"
+
+msgid "false"
+msgstr "關閉"
+
+msgid "home"
+msgstr "主頁"
+
+msgid "invalid profile name"
+msgstr "無效的設定檔名稱"
+
+msgid "left"
+msgstr "左"
+
+msgid "many"
+msgstr "多區域"
+
+msgid "minimal"
+msgstr "最小"
+
+msgid "mlc01 path"
+msgstr "mlc01 路徑"
+
+msgid "never"
+msgstr "從未"
+
+msgid "otp.bin could not be found"
+msgstr "找不到 otp.bin"
+
+msgid "otp.bin is corrupted or has invalid size"
+msgstr "otp.bin 已損壞或大小無效"
+
+msgid "otp.bin is invalid"
+msgstr "otp.bin 無效"
+
+msgid "otp.bin missing in Cemu directory"
+msgstr "Cemu 目錄缺少 otp.bin"
+
+msgid "profile deleted"
+msgstr "已刪除設定檔"
+
+msgid "profile loaded"
+msgstr "已載入設定檔"
+
+msgid "profile saved"
+msgstr "已儲存設定檔"
+
+msgid "profile {0} for this game"
+msgstr "此遊戲的設定檔「{0}」"
+
+msgid "right"
+msgstr "右"
+
+msgid "save"
+msgstr "存檔"
+
+msgid "seeprom.bin could not be found"
+msgstr "找不到 seeprom.bin"
+
+msgid "seeprom.bin is corrupted or has invalid size"
+msgstr "seeprom.bin 損壞或大小無效"
+
+msgid "seeprom.bin is invalid"
+msgstr "seeprom.bin 無效"
+
+msgid "seeprom.bin missing in Cemu directory"
+msgstr "Cemu 目錄缺少 seeprom.bin"
+
+msgid "show screen"
+msgstr "顯示螢幕"
+
+msgid "touch screen and sensors of this device"
+msgstr "此裝置的觸控螢幕與感測器"
+
+msgid "true"
+msgstr "開啟"
+
+msgid "unknown"
+msgstr "未知"
+
+msgid "up"
+msgstr "上"
+
+msgid "update"
+msgstr "更新檔"
+
+msgid "{0} FPS"
+msgstr "{0} FPS"
+
+msgid "{0} buttons mapped from {1}"
+msgstr "已從 {1} 對應 {0} 個按鍵"
+
+msgid "{0} folder(s) added"
+msgstr "已新增 {0} 個資料夾"
+
+msgid "{0} · {1}x{2}"
+msgstr "{0} · {1}x{2}"
+
+msgid "{0}%"
+msgstr "{0}%"
+
+msgid "{0}% of the width"
+msgstr "寬度的 {0}%"
+
+msgid "{0}, version {1}"
+msgstr "{0}，版本 {1}"
+
+msgid "{} files have an invalid hash!\nDo you want to export a list of them to a file?"
+msgstr "{} 個檔案的雜湊值無效！\n您想將無效檔案的列表匯出到一個檔案中嗎？"
+
+msgid "Ⓐ change"
+msgstr "Ⓐ 變更"
+
+msgid "▲ ▼ change   Ⓐ done   Ⓑ cancel"
+msgstr "▲ ▼ 切換   Ⓐ 完成   Ⓑ 取消"
+
+msgid "◀ ▶ change   Ⓐ done   Ⓑ cancel"
+msgstr "◀ ▶ 切換   Ⓐ 完成   Ⓑ 取消"
+
+msgid "◀ ▶ change   Ⓐ done   Ⓑ 取消"
+msgstr "◀ ▶ 切換   Ⓐ 完成   Ⓑ 取消"
