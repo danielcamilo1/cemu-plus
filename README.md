@@ -1,3 +1,5 @@
+**English** | [台灣繁體中文](README.zh-TW.md)
+
 # Cemu Plus (Wii U Emulator for Android)
 
 [![Build](https://github.com/danielcamilo1/cemu-plus/actions/workflows/android_release.yml/badge.svg)](https://github.com/danielcamilo1/cemu-plus/actions/workflows/android_release.yml)
